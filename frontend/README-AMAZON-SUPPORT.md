@@ -1,0 +1,1 @@
+Extract into Website/frontend. Replaces three international files only. Requires previous Books & Sticky Header patch. Support payments are disabled until supportUrl in InternationalApp.tsx is set to your real Ko-fi URL. Amazon availability is not verified. Add Moonbriar paperback asin in books.ts once live. No backend changes.

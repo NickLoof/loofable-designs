@@ -39,3 +39,28 @@ backend/uploads/
 # Python cache
 __pycache__/
 *.pyc
+# Additional Python files
+.venv/
+venv/
+.pytest_cache/
+*.pyo
+
+# Database backups
+*.sqlite
+*.sqlite3
+*.db.bak
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+
+# Project backups and patches
+*.zip
+*.rar
+*.7z

@@ -1,0 +1,1 @@
+Extract into Website/frontend. Replaces InternationalApp.tsx and international.css from Amazon & Support patch. Payment remains disabled until supportUrl is set. Back up any local edits first. Browser/build not tested.

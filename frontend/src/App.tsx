@@ -8,7 +8,10 @@ import Impressum from './pages/Impressum';
 import Datenschutz from './pages/Datenschutz';
 import Layout from './Layout';
 
+import { InternationalApp, isInternational } from "./international/InternationalApp";
+
 function App() {
+  if (isInternational()) return <InternationalApp />;
 
   return (
     <Routes>

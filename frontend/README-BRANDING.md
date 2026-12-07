@@ -1,0 +1,1 @@
+Extract into frontend/ and replace the two international files. Existing App.tsx and books.ts are unchanged. Test /?site=international and /?site=german. English WebStudio is still a placeholder; no backend changes. Build not tested.
