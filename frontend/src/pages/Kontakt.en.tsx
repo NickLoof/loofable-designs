@@ -443,7 +443,7 @@ function Contact () {
                                         <input type="checkbox" id="contact-form-privacy-check" checked={contactForm.privacyAccepted} 
                                         onChange={(event) => {setContactForm({...contactForm, privacyAccepted: event.target.checked});
                                         setContactErrors({...contactErrors, privacyAccepted: ""})}} />
-                                        <label htmlFor="contact-form-privacy-check">I have read the privacy notice and consent to the processing of my data.</label>
+                                        <label htmlFor="contact-form-privacy-check">I have read the <a href="/datenschutz" target="_blank" rel="noopener noreferrer">privacy notice</a>.</label>
                                     </div>
                                     {contactErrors.privacyAccepted && (<p className="contact-form-error">{contactErrors.privacyAccepted}</p>)}
                                 </div>
@@ -830,7 +830,7 @@ function Contact () {
                                     <input type="checkbox" id="project-form-privacy-check" checked={projectForm.privacyAccepted} 
                                     onChange={(event) => {setProjectForm({...projectForm, privacyAccepted: event.target.checked});
                                     setProjectErrors({...projectErrors, privacyAccepted: ""})}} />
-                                    <label htmlFor="project-form-privacy-check">I have read the privacy notice and consent to the processing of my data.</label>
+                                    <label htmlFor="project-form-privacy-check">I have read the <a href="/datenschutz" target="_blank" rel="noopener noreferrer">privacy notice</a>.</label>
                                 </div>
                                 {projectErrors.privacyAccepted &&(<p className="project-form-error privacy-error">{projectErrors.privacyAccepted}</p>)}
                                 <div className="project-form-submit-button-container">

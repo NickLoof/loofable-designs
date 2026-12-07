@@ -44,6 +44,8 @@ function Impressum(){
                         E-Mail: <a href="mailto:contact@loofable-designs.de">contact@loofable-designs.de</a>
                     </p>
                 </section>
+                <p>Loofable WebStudio, Loofable Publishing und Loofable Games sind Bereiche von Loofable Designs und keine eigenständigen Rechtsträger.</p>
+                <p><a href="https://loofable-designs.com/impressum" lang="en">Legal notice in English</a></p>
             </main>
         </div>
     )

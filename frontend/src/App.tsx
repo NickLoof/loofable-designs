@@ -1,3 +1,4 @@
+import Seo from "./Seo";
 import './App.css'
 import Home  from "./pages/Home";
 import Prices from './pages/Preise';
@@ -11,7 +12,11 @@ import Layout from './Layout';
 import { InternationalApp, isInternational } from "./international/InternationalApp";
 
 function App() {
-  if (isInternational()) return <InternationalApp />;
+  const international = isInternational();
+  return <><Seo international={international}/>{international ? <InternationalApp/> : <GermanApp/>}</>;
+}
+
+function GermanApp() {
 
   return (
     <Routes>

@@ -1,0 +1,82 @@
+{
+  "en": {
+    "/": [
+      "Loofable Designs | Independent Creative Studio",
+      "Discover Loofable Designs: custom websites, imaginative coloring books and indie games."
+    ],
+    "/webdesign": [
+      "Custom Web Design for Small Businesses | Loofable WebStudio",
+      "Explore custom websites and online shops for small businesses, with interactive demos and transparent pricing."
+    ],
+    "/webdesign/pricing": [
+      "Web Design Pricing & Packages | Loofable WebStudio",
+      "Explore website packages, redesign options and add-ons. Calculate a non-binding estimate for your project."
+    ],
+    "/webdesign/contact": [
+      "Request a Website Quote | Loofable WebStudio",
+      "Tell us about your website project and request a free, non-binding quote."
+    ],
+    "/publishing": [
+      "Coloring Books for Kids & Adults | Loofable Publishing",
+      "Discover cozy Christmas coloring books and magical fantasy worlds. Browse book covers and interior previews."
+    ],
+    "/games": [
+      "Indie Games & Jelly Town | Loofable Games",
+      "Discover Jelly Town, a cozy fantasy adventure in development at Loofable Games."
+    ],
+    "/contact": [
+      "Contact | Loofable Designs",
+      "Get in touch with Loofable Designs about publishing, games or our creative studio."
+    ],
+    "/support": [
+      "Support Independent Creativity | Loofable Designs",
+      "Support the creation of new books and indie games through optional contributions."
+    ],
+    "/impressum": [
+      "Legal Notice | Loofable Designs",
+      "Legal information and contact details for Loofable Designs."
+    ],
+    "/datenschutz": [
+      "Privacy Notice | Loofable Designs",
+      "Learn how Loofable Designs handles personal data and external services."
+    ],
+    "/publishing/books/christmas-at-tinselwood": [
+      "Christmas at Tinselwood | Coloring Book | Loofable Publishing",
+      "Join eight woodland friends for Christmas coloring adventures, from baking cookies to snowy sled rides."
+    ],
+    "/publishing/books/hollybell-hollow": [
+      "Christmas in Hollybell Hollow | Coloring Book | Loofable Publishing",
+      "Explore a whimsical Christmas village with snowy streets, charming shops and cozy interiors."
+    ],
+    "/publishing/books/secrets-of-moonbriar-woods": [
+      "Secrets of Moonbriar Woods | Coloring Book | Loofable Publishing",
+      "Escape into mystical woodland paths, magical cottages, enchanted gardens and crystal-filled caves."
+    ]
+  },
+  "de": {
+    "/": [
+      "Webdesign Kiel für kleine Unternehmen | Loofable Designs",
+      "Individuelle Websites und Online-Shops für Selbstständige und kleine Unternehmen in Kiel und Umgebung."
+    ],
+    "/preise": [
+      "Webdesign Preise & Pakete | Loofable Designs",
+      "Entdecken Sie Website-Pakete, Redesigns und Zusatzleistungen mit transparenten Preisen."
+    ],
+    "/kontakt": [
+      "Kontakt & Website-Angebot | Loofable Designs",
+      "Kontaktieren Sie Loofable Designs für ein unverbindliches Angebot für Ihre Website."
+    ],
+    "/about-loofable": [
+      "Über Loofable Designs | Webdesign Kiel",
+      "Lernen Sie Loofable Designs und unser Angebot für kleine Unternehmen kennen."
+    ],
+    "/impressum": [
+      "Impressum | Loofable Designs",
+      "Rechtliche Angaben und Kontaktdaten von Loofable Designs."
+    ],
+    "/datenschutz": [
+      "Datenschutzerklärung | Loofable Designs",
+      "Informationen zur Verarbeitung personenbezogener Daten auf unserer Website."
+    ]
+  }
+}
