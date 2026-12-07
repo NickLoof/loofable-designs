@@ -18,3 +18,12 @@ for(const [lang,routes] of Object.entries(config)){
  }
 }
 console.log('Generated domain-specific HTML metadata for all configured routes.');
+// Copy static SEO assets into the production build.
+const seoFs = await import("node:fs/promises");
+
+await seoFs.cp("public/seo", "dist/seo", {
+  recursive: true,
+  force: true,
+});
+
+console.log("Static SEO assets copied successfully.");
