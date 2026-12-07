@@ -1,9 +1,9 @@
 import "./LiveDemo.css";
 import { Monitor, Tablet, Smartphone } from "lucide-react";
 import {useState, useRef} from "react";
-import RestaurantDemo from "./RestaurantDemo";
-import HandwerkDemo from "./HandwerkDemo";
-import OnlineShopDemo from "./OnlineShopDemo";
+import RestaurantDemo from "./RestaurantDemo.en";
+import HandwerkDemo from "./HandwerkDemo.en";
+import OnlineShopDemo from "./OnlineShopDemo.en";
 
 function LiveDemo() {
     const [selectedDemo, setSelectedDemo] = useState("restaurant");
@@ -49,7 +49,7 @@ function LiveDemo() {
                         {selectedDemo === "online-shop"&&<OnlineShopDemo demoScreenRef={demoScreenRef}/>}
                     </div>
                 </div>
-                <p className="live-demo-disclaimer"><strong>Note:</strong> The businesses, content and images shown in these live demos are for demonstration purposes only. Some images were AI-generated. The sample sites currently use German content.</p>
+                <p className="live-demo-disclaimer"><strong>Note:</strong> The businesses, content and images shown in these live demos are for demonstration purposes only. Some images were AI-generated.</p>
             </div>
         </section>
     )

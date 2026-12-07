@@ -1,0 +1,79 @@
+/* Scoped to English demo roots only; keep the parent studio typography out. */
+.lf-studio .restaurant-demo-en { font-family: 'Cormorant Garamond', Georgia, serif; }
+.lf-studio .trade-demo-en { font-family: Barlow, Arial, sans-serif; }
+.lf-studio .online-shop-demo-en { font-family: Satoshi, Arial, sans-serif; }
+.lf-studio :is(.restaurant-demo-en,.trade-demo-en,.online-shop-demo-en) :is(button,input,select,textarea) { font-family: inherit; }
+.lf-studio .restaurant-demo-en .restaurant-navlinks-link { font-family: 'Cormorant Garamond', Georgia, serif; color: #242015; }
+.lf-studio .restaurant-demo-en .restaurant-navlinks-link:hover { color: #80652e; }
+.lf-studio .restaurant-demo-en :is(.restaurant-hero-primary,.restaurant-hero-secondary) { color: #211b10; display:inline-flex; align-items:center; justify-content:center; text-align:center; width: auto; max-width:100%; }
+.lf-studio .restaurant-demo-en .restaurant-hero-ctas { flex-wrap:wrap; justify-content:center; gap:clamp(12px,3cqw,50px); }
+.lf-studio .restaurant-demo-en .restaurant-cuisine-menu-button { min-width:0; height:auto; min-height:160px; padding:24px 12px; }
+.lf-studio .restaurant-demo-en .restaurant-cuisine-menu-button-h2 { width:auto; max-width:100%; font-size:clamp(22px,3cqw,40px); color:#4f4827; text-align:center; }
+.lf-studio .restaurant-demo-en .restaurant-footer { padding:24px; }
+.lf-studio .restaurant-demo-en .restaurant-footer-logo-info-container { width:100%; gap:24px; }
+.lf-studio .restaurant-demo-en .restaurant-footer-logo-container { min-width:0; flex:0 1 300px; }
+.lf-studio .restaurant-demo-en .restaurant-footer-logo { width:100%; max-width:300px; height:auto; margin:0; }
+.lf-studio .restaurant-demo-en .restaurant-footer-info { flex:1; min-width:0; gap:20px; overflow-wrap:anywhere; }
+.lf-studio .restaurant-demo-en .restaurant-footer-navigation ul { padding:0; }
+.lf-studio .restaurant-demo-en .restaurant-footer-navigation button { font-size:inherit; padding:0; text-align:left; }
+.lf-studio .restaurant-demo-en .restaurant-footer-contact a { color:#6e530c; }
+.lf-studio .trade-demo-en .trade-hero-content-ctas { flex-wrap:wrap; justify-content:center; gap:clamp(12px,3cqw,60px); }
+.lf-studio .trade-demo-en .trade-hero-content-cta { font-family:Barlow,Arial,sans-serif; text-align:center; font-size:clamp(18px,2.4cqw,30px); }
+.lf-studio .online-shop-demo-en .online-shop-hero-cta-container { flex-wrap:wrap; }
+.lf-studio .online-shop-demo-en :is(.online-shop-hero-cta-primary,.online-shop-hero-cta-secondary) { display:inline-flex; align-items:center; justify-content:center; text-align:center; width:fit-content; max-width:100%; min-height:48px; padding:12px 20px; font-size:clamp(18px,2.3cqw,30px); line-height:1.2; }
+.lf-studio .online-shop-demo-en .online-shop-hero-cta-primary { color:#160f01; }
+.lf-studio .online-shop-demo-en .online-shop-hero-cta-secondary { color:#fff5e3; }
+.lf-studio .online-shop-demo-en .online-shop-hero-text-container p { max-width:100%; }
+@container (max-width:800px) {
+ .lf-studio .restaurant-demo-en .restaurant-footer-logo-container { flex-basis:auto; width:min(100%,280px); }
+ .lf-studio .restaurant-demo-en .restaurant-footer-info { width:100%; }
+}
+
+/* Responsive to the simulated device, not the browser window. */
+.lf-studio :is(.restaurant-demo-en,.online-shop-demo-en) { width:100%; min-width:0; max-width:100%; }
+.lf-studio .restaurant-demo-en :is(.restaurant-cuisine,.restaurant-cuisine-dishes,.restaurant-footer,.restaurant-footer-logo-info-container) { width:100%; min-width:0; max-width:100%; }
+.lf-studio .restaurant-demo-en .restaurant-cuisine-dishes { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.lf-studio .restaurant-demo-en .restaurant-cuisine-dish { min-width:0; max-width:100%; overflow-wrap:break-word; }
+.lf-studio .restaurant-demo-en .restaurant-footer-info { grid-template-columns:repeat(3,minmax(0,1fr)); margin:0; }
+.lf-studio .restaurant-demo-en .restaurant-footer-navigation .restaurant-navlinks-link { font-size:inherit; }
+.lf-studio .online-shop-demo-en .online-shop-footer a { color:#f4dfbc; }
+.lf-studio .online-shop-demo-en .online-shop-footer-top-section h2 { color:#f4dfbc; }
+.lf-studio .online-shop-demo-en .online-shop-footer-bottom { flex-wrap:wrap; gap:12px; align-items:center; }
+.lf-studio .online-shop-demo-en .online-shop-footer-bottom-social { width:auto; min-width:0; max-width:100%; flex-wrap:wrap; justify-content:center; gap:12px; margin:0; padding:0; }
+@container (max-width:1000px) {
+ .lf-studio .restaurant-demo-en .restaurant-cuisine-dishes { grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
+ .lf-studio .restaurant-demo-en .restaurant-footer-logo-info-container { flex-wrap:wrap; }
+}
+@container (max-width:600px) {
+ .lf-studio .restaurant-demo-en .restaurant-navbar-container { width:100%; padding:10px 16px; }
+ .lf-studio .restaurant-demo-en .restaurant-navbar-logo { display:block; width:min(100%,260px); height:auto; margin:0 auto; transform:none; }
+ .lf-studio .restaurant-demo-en .restaurant-navlinks { width:100%; min-width:0; }
+ .lf-studio .restaurant-demo-en .restaurant-hero-background { height:500px; }
+ .lf-studio .restaurant-demo-en .restaurant-hero-content { width:90%; gap:20px; }
+ .lf-studio .restaurant-demo-en .restaurant-hero-text h2 { font-size:clamp(28px,9cqw,42px); }
+ .lf-studio .restaurant-demo-en .restaurant-hero-text p { font-size:clamp(18px,5.5cqw,24px); }
+ .lf-studio .restaurant-demo-en .restaurant-hero-ctas { flex-direction:column; gap:12px; font-size:20px; }
+ .lf-studio .restaurant-demo-en .restaurant-cuisine { padding:32px 0; }
+ .lf-studio .restaurant-demo-en .restaurant-cuisine-heading { padding:0 16px; }
+ .lf-studio .restaurant-demo-en .restaurant-cuisine-heading h2 { font-size:32px; }
+ .lf-studio .restaurant-demo-en .restaurant-cuisine-dishes { grid-template-columns:minmax(0,1fr); gap:18px; padding:16px; }
+ .lf-studio .restaurant-demo-en :is(.restaurant-cuisine-dish,.restaurant-cuisine-menu-button) { width:100%; max-width:100%; margin:0; }
+ .lf-studio .restaurant-demo-en .restaurant-cuisine-menu-button-p { display:block; }
+ .lf-studio .restaurant-demo-en .restaurant-about-us { padding:20px 16px; }
+ .lf-studio .restaurant-demo-en .restaurant-about-us-values-container { flex-wrap:wrap; }
+ .lf-studio .restaurant-demo-en .restaurant-reservation-content { width:100%; padding:0 16px; }
+ .lf-studio .restaurant-demo-en .restaurant-reservation-info { flex-direction:column; gap:20px; }
+ .lf-studio .restaurant-demo-en .restaurant-reservation-submit-button { max-width:100%; margin:20px 0; }
+ .lf-studio .restaurant-demo-en .restaurant-footer { padding:24px 16px; text-align:center; }
+ .lf-studio .restaurant-demo-en .restaurant-footer-logo-info-container { flex-direction:column; align-items:center; }
+ .lf-studio .restaurant-demo-en .restaurant-footer-info { display:grid; grid-template-columns:minmax(0,1fr); width:100%; gap:20px; text-align:center; }
+ .lf-studio .restaurant-demo-en :is(.restaurant-footer-navigation,.restaurant-footer-contact,.restaurant-footer-legal-info) { min-width:0; margin:0; }
+ .lf-studio .restaurant-demo-en .restaurant-footer-navigation button { text-align:center; }
+ .lf-studio .online-shop-demo-en .online-shop-footer-top { grid-template-columns:repeat(2,minmax(0,1fr)); padding:20px 16px; gap:18px 12px; }
+ .lf-studio .online-shop-demo-en .online-shop-footer-top-section { min-width:0; overflow-wrap:anywhere; }
+ .lf-studio .online-shop-demo-en .online-shop-footer-bottom { flex-direction:column; justify-content:center; text-align:center; padding:16px; margin-top:0; }
+ .lf-studio .online-shop-demo-en .online-shop-trust { display:grid; grid-template-columns:minmax(0,1fr); gap:16px; padding:24px; }
+ .lf-studio .online-shop-demo-en .online-shop-trust-item { min-width:0; padding:0; gap:16px; }
+ .lf-studio .online-shop-demo-en .online-shop-trust-item-icon { flex-shrink:0; width:28px; height:28px; scale:1; }
+ .lf-studio .online-shop-demo-en .online-shop-trust-item-text { min-width:0; font-size:15px; line-height:1.4; }
+}

@@ -403,3 +403,97 @@ body.lf-international-body { overflow-x: clip !important; }
 .lf-studio .lf-support-panel .lf-button { background:#92a8bd; color:#15171e; width:fit-content; max-width:100%; text-align:center; }
 .lf-studio .lf-support-card:focus-visible,.lf-studio .lf-support-nav:focus-visible,.lf-studio .lf-game-support:focus-visible { outline:2px solid #d5e4f0; outline-offset:4px; }
 @media(prefers-reduced-motion:reduce){.lf-studio .lf-support-card,.lf-studio .lf-support-nav,.lf-studio .lf-game-support,.lf-support-heart,.lf-support-cta span { transition:none !important; transform:none !important; }}
+
+/* Compact international mobile navigation */
+.lf-studio .lf-mobile-toggle,.lf-studio .lf-section-toggle { display:none; }
+@media (max-width: 860px) {
+ .lf-studio .lf-sticky-nav .lf-header { display:flex; flex-direction:row; flex-wrap:nowrap; justify-content:space-between; align-items:center; padding:10px 16px; gap:12px; }
+ .lf-studio .lf-sticky-nav .lf-logo img { width:140px; height:48px; }
+ .lf-studio .lf-mobile-toggle,.lf-studio .lf-section-toggle { display:block; font:inherit; font-size:15px; color:var(--lf-accent); background:var(--lf-bg); border:1px solid #ffffff38; border-radius:8px; padding:9px 14px; cursor:pointer; width:auto; margin:0; }
+ .lf-studio .lf-section-toggle { width:100%; border-radius:0; border-width:0 0 1px; min-height:40px; }
+ .lf-studio .lf-sticky-nav .lf-header nav,.lf-studio .lf-sticky-nav .lf-webstudio-nav { display:none; }
+ .lf-studio .lf-sticky-nav .lf-header nav.lf-menu-open,.lf-studio .lf-sticky-nav .lf-webstudio-nav.lf-menu-open { display:flex; position:absolute; top:100%; left:0; right:0; width:100%; max-width:none; flex-direction:column; align-items:stretch; justify-content:flex-start; gap:0; padding:8px 18px; background:var(--lf-bg); max-height:50vh; overflow-y:auto; box-shadow:0 12px 24px #0006; border-bottom:1px solid #ffffff30; }
+ .lf-studio .lf-sticky-nav .lf-menu-open a { display:block; width:100%; max-width:none; margin:0; padding:10px 12px; text-align:left; }
+ .lf-studio .lf-sticky-nav .lf-header nav .lf-support-nav { margin-block:4px; }
+ .lf-studio .lf-footer { flex-direction:column; align-items:center; justify-content:center; text-align:center; gap:12px; padding:24px 16px; }
+ .lf-studio .lf-footer a,.lf-studio .lf-footer span { width:auto; max-width:100%; margin:0; text-align:center; padding:4px 0; }
+ .lf-studio .lf-original-webstudio .contact-form-privacy,.lf-studio .lf-original-webstudio .project-form-privacy,.lf-studio .lf-contact .lf-consent { display:flex; flex-direction:row; align-items:flex-start; justify-content:center; gap:12px; width:100%; text-align:left; }
+ .lf-studio .lf-original-webstudio .contact-form-privacy input[type=checkbox],.lf-studio .lf-original-webstudio .project-form-privacy input[type=checkbox],.lf-studio .lf-contact .lf-consent input[type=checkbox] { flex:0 0 20px; width:20px; height:20px; margin:3px 0 0; padding:0; accent-color:var(--lf-accent); }
+ .lf-studio .lf-original-webstudio .contact-form-privacy label,.lf-studio .lf-original-webstudio .project-form-privacy label,.lf-studio .lf-contact .lf-consent span { flex:1 1 0; min-width:0; width:auto; margin:0; text-align:left; }
+ .lf-studio .lf-original-webstudio .hero-headline { max-width:100%; }
+ .lf-studio .lf-original-webstudio .hero-headline h1 { overflow-wrap:normal; }
+ .lf-studio .lf-original-webstudio .hero-headline h1 span { color:#92c69a; }
+}
+
+/* International pricing: responsive card alignment and calculator border */
+.lf-studio .lf-original-webstudio .prices-calculator-container {
+    border: 2px solid #67d467;
+}
+@media (max-width: 900px) {
+    .lf-studio .lf-original-webstudio .prices-redesign-packages-grid {
+        grid-template-columns: minmax(0, 1fr);
+        justify-items: center;
+    }
+    .lf-studio .lf-original-webstudio .prices-redesign-package {
+        width: 100%;
+        min-width: 0;
+        max-width: 500px;
+        justify-self: center;
+    }
+    .lf-studio .lf-original-webstudio .prices-redesign-package .prices-package-button {
+        max-width: 100%;
+    }
+}
+@media (max-width: 550px) {
+    .lf-studio .lf-original-webstudio .prices-container {
+        padding-inline: 16px;
+    }
+    .lf-studio .lf-original-webstudio .prices-redesign-packages-grid {
+        width: 100%;
+    }
+    .lf-studio .lf-original-webstudio .prices-redesign-package {
+        width: 100%;
+        padding: 20px;
+        min-width: 0;
+        scale: 1;
+    }
+    .lf-studio .lf-original-webstudio .prices-redesign-package.selected {
+        border-color: #92c69a;
+    }
+    .lf-studio .lf-original-webstudio .prices-packages-redesign-header {
+        text-align: center;
+        width: 100%;
+    }
+    .lf-studio .lf-original-webstudio .prices-calculator-container {
+        width: 95%;
+        min-width: 0;
+        margin: 40px auto;
+        padding: 20px 15px;
+        align-items: center;
+        border: 2px solid #67d467;
+    }
+    .lf-studio .lf-original-webstudio .prices-selected-addon,
+    .lf-studio .lf-original-webstudio .prices-selected-package,
+    .lf-studio .lf-original-webstudio .prices-calculator-sum-header {
+        width: 100%;
+        min-width: 0;
+    }
+    .lf-studio .lf-original-webstudio .prices-calculator-sum-header {
+        text-align: center;
+        align-items: center;
+    }
+    .lf-studio .lf-original-webstudio .prices-calculator-sum-header p {
+        color: #92c69a;
+    }
+    .lf-studio .lf-original-webstudio .prices-calculator-sum-body {
+        width: 100%;
+        max-width: 280px;
+        min-width: 0;
+    }
+    .lf-studio .lf-original-webstudio .prices-selected-package-name-price,
+    .lf-studio .lf-original-webstudio .prices-selected-package-quantity-name-price {
+        flex-wrap: wrap;
+        gap: 12px;
+        overflow-wrap: anywhere;
+    }
+}

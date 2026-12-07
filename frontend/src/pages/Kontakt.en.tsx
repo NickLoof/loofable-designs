@@ -14,7 +14,7 @@ function Contact () {
 
     description?.setAttribute(
     "content",
-    "Kontaktiere Loofable Designs für deine neue Website, deinen Online store oder ein Website redesign. Gemeinsam besprechen wir dein Projekt unverbindlich."
+    "Contact Loofable WebStudio about your new website, online store or redesign. Let's discuss your project with no obligation."
     );
     }, []);
 
@@ -111,7 +111,7 @@ function Contact () {
         if(!contactForm.message.trim()){
             newErrors.message = "Please enter a message."
         }else if(contactForm.message.trim().length < 20){
-            newErrors.message = "Your message sollte mindestens 20 Zeichen lang sein."
+            newErrors.message = "Your message must be at least 20 characters long."
         }
         if(!contactForm.privacyAccepted){
             newErrors.privacyAccepted = "Please accept the privacy notice."
@@ -145,7 +145,7 @@ function Contact () {
                 privacyAccepted: false
             });
 
-            setToast({message: "Anfrage erfolgreich gesendet!", type: "success"})
+            setToast({message: "Inquiry sent successfully!", type: "success"})
             setCalculatorSelection(null);
             window.scrollTo({
                 top: 0,
@@ -154,7 +154,7 @@ function Contact () {
 
         }else{
             setToast({
-                message: "Beim Senden ist etwas schiefgelaufen.",
+                message: "Something went wrong while sending your inquiry.",
                 type: "error"
             })
         }  
@@ -223,7 +223,7 @@ function Contact () {
             newErrors.companyDescription = "Please briefly describe your business."
         }
         if(!projectForm.projectType.trim()){
-            newErrors.projectType = "Bitte gib eine Project type an."
+            newErrors.projectType = "Please select a project type."
         }
         if(!projectForm.timeline.trim()){
             newErrors.timeline = "Please select a preferred timeline."
@@ -234,7 +234,7 @@ function Contact () {
         if(!projectForm.message.trim()){
             newErrors.message = "Please enter a message."
         }else if(projectForm.message.trim().length < 20){
-            newErrors.message = "Your message sollte mindestens 20 Zeichen lang sein."
+            newErrors.message = "Your message must be at least 20 characters long."
         }
         if(!projectForm.privacyAccepted){
             newErrors.privacyAccepted = "Please accept the privacy notice."
@@ -277,7 +277,7 @@ function Contact () {
         console.log(data);
         if (response.ok){
             setToast({
-                message: "Project inquiry erfolgreich gesendet!",
+                message: "Project inquiry sent successfully!",
                 type: "success"
             });
             setCalculatorSelection(null);
@@ -320,7 +320,7 @@ function Contact () {
                 });
         }else{
             setToast({
-                message: "Beim Senden der Project inquiry ist etwas schiefgelaufen.",
+                message: "Something went wrong while sending your project inquiry.",
                 type: "error"
             });
         }
@@ -367,12 +367,12 @@ function Contact () {
                                 <h2>Package</h2>
                                 <div className="contact-calculator-package-name-price">
                                     <h3>{calculatorSelection.selectedPackage.name}</h3>
-                                    <h3>{new Intl.NumberFormat("en-IE", {style: "currency", currency: "EUR",}).format(calculatorSelection.selectedPackage.price ?? 0)}</h3>
+                                    <h3>{calculatorSelection.selectedPackage.price === null ? "Price on request" : new Intl.NumberFormat("en-IE", {style: "currency", currency: "EUR",}).format(calculatorSelection.selectedPackage.price)}</h3>
                                 </div>
                             </div>
                             <div className="contact-calculator-addons">
                                 <h2>Add-ons</h2>
-                                {Object.entries(calculatorSelection.addonQuantities).map(([name, quantity]) => (
+                                {Object.entries(calculatorSelection.addonQuantities).filter(([, quantity]) => quantity > 0).map(([name, quantity]) => (
                                     <div key={name} className="contact-calculator-addons-name">
                                         <h3>{name}{" "}{quantity} x</h3>
                                         <h3></h3>
@@ -386,7 +386,7 @@ function Contact () {
                             </div>
                             <div className="contact-calculator-total">
                                 <h3>Estimated investment</h3>
-                                <h3>{new Intl.NumberFormat("en-IE", {style: "currency", currency: "EUR",}).format(calculatorSelection.total)}</h3>
+                                <h3>{calculatorSelection.selectedPackage.price === null ? "Custom quote required" : new Intl.NumberFormat("en-IE", {style: "currency", currency: "EUR",}).format(calculatorSelection.total)}</h3>
                             </div>
                         </div>
                     )}
@@ -637,7 +637,7 @@ function Contact () {
                                             <label
                                                 htmlFor="project-form-image-input"
                                                 className="project-form-upload-button">
-                                                Bilder auswählen
+                                                Select images
                                             </label>
                                             <input id="project-form-image-input" type="file" accept="image/*" multiple className="project-form-upload-input"
                                             onChange={handleImageUpload}/>
