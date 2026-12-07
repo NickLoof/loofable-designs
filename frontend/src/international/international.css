@@ -497,3 +497,6 @@ body.lf-international-body { overflow-x: clip !important; }
         overflow-wrap: anywhere;
     }
 }
+
+/* Hero slogan accents — use the existing division palette. */
+.lf-studio h1 .lf-hero-accent { color: var(--lf-accent); font: inherit; letter-spacing: inherit; }
