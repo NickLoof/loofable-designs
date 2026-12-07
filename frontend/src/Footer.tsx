@@ -37,6 +37,13 @@ function Footer () {
                     </div>
                 </div>
             </div>
+            <div className="de-discover">
+                <h3>Entdecke Loofable</h3>
+                <div className="de-discover-links">
+                    <a className="de-publishing" href="https://loofable-designs.com/publishing">Loofable Publishing <span aria-hidden="true">↗</span></a>
+                    <a className="de-games" href="https://loofable-designs.com/games">Loofable Games <span aria-hidden="true">↗</span></a>
+                </div>
+            </div>
             <div className="footer-bottom">
                 <p>© 2026 Loofable Designs. Alle Rechte vorbehalten.</p>
             </div>

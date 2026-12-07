@@ -1,0 +1,26 @@
+/* German site cross-domain navigation only. */
+.navbar .navbar-mobile-button-container { display:flex; align-items:center; gap:12px; }
+.navbar .de-crosslinks { display:flex; align-items:center; gap:10px; }
+.navbar .de-crosslinks a { width:auto; white-space:nowrap; text-decoration:none; color:#a0d4ad; font-size:15px; text-align:center; }
+.navbar .de-international { display:inline-flex; align-items:center; gap:6px; border:1px solid #51936a; border-radius:8px; padding:7px 10px; }
+.navbar .de-crosslinks a:hover { color:white; background:#173723; }
+.navbar .de-crosslinks a:focus-visible, .footer-container .de-discover a:focus-visible { outline:2px solid #a0d4ad; outline-offset:3px; }
+/* Switch to existing mobile menu earlier to accommodate extra desktop links. */
+@media (min-width:1301px) and (max-width:1700px) {
+ .navbar .nav-links { display:none; }
+ .navbar .navbar-menu-button-container { display:block; border:0; background:transparent; color:#51936a; cursor:pointer; }
+ .navbar .navbar-menu, .navbar .navbar-menu-x { display:block; padding:8px; color:#51936a; }
+ .navbar .navbar-menu-overlay { display:block; position:absolute; top:100%; right:20px; z-index:1000; }
+ .navbar .navbar-menu-window { background:#0b2216; border:1px solid green; border-radius:15px; padding:15px 20px; min-width:220px; }
+ .navbar .navbar-menu-links ul { list-style:none; display:flex; flex-direction:column; gap:14px; margin:0; padding:0; }
+ .navbar .navbar-menu-links a { color:white; text-decoration:none; }
+}
+@media(max-width:850px) { .navbar .de-crosslinks { display:none; } }
+.navbar .navbar-menu-window { max-width:calc(100vw - 40px); max-height:calc(100dvh - 85px); overflow-y:auto; }
+.footer-container .de-discover { width:95%; padding:20px 12px; text-align:center; }
+.footer-container .de-discover h3 { margin:0 0 12px; }
+.footer-container .de-discover-links { display:flex; justify-content:center; flex-wrap:wrap; gap:12px; }
+.footer-container .de-discover-links a { width:auto; text-align:center; text-decoration:none; border:1px solid currentColor; padding:8px 14px; border-radius:9px; transition:background .2s; }
+.footer-container .de-publishing { color:#e4bd80; background:#30271b; }
+.footer-container .de-games { color:#c4ace9; background:#2b2239; }
+.footer-container .de-discover-links a:hover { background:#ffffff16; }

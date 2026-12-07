@@ -1,8 +1,9 @@
 import "./Navbar.css";
+import "./GermanCrossLinks.css";
 import logo from "./assets/branding/loofable-designs-logo-3d.svg";
 import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Menu, X } from "lucide-react";
+import { Menu, X, Globe } from "lucide-react";
 
 function Navbar () {
     const location = useLocation();
@@ -70,6 +71,7 @@ function Navbar () {
                 </div>
             </div>
             <div className="navbar-mobile-button-container">
+                <div className="de-crosslinks"><a href="https://loofable-designs.com/" className="de-international"><Globe size={16} aria-hidden="true"/> International</a><a href="https://loofable-designs.com/webdesign" lang="en" aria-label="English WebStudio" className="de-language">EN</a></div>
                 <Link to="/kontakt" className="navbar-button">Kostenloses Angebot</Link>
                 <button className="navbar-menu-button-container" onClick={() => setNavbarMenuOpen(!navbarMenuOpen)}>{navbarMenuOpen
                 ?<X size={50} className="navbar-menu-x"/>
@@ -91,6 +93,8 @@ function Navbar () {
                                     <li><Link to="/#prozess" onClick={() => setNavbarMenuOpen(false)} 
                                     className={location.pathname === "/" && activeSection === "prozess"?"active":""}>Prozess</Link></li>
                                     <li><Link to="/preise" onClick={() => setNavbarMenuOpen(false)}  className={location.pathname === "/preise" ? "active" : ""}>Preise</Link></li>
+                                    <li><a href="https://loofable-designs.com/">International ↗</a></li>
+                                    <li><a href="https://loofable-designs.com/webdesign" lang="en">English WebStudio ↗</a></li>
                                 </ul>
                             </div>
                         </div>
