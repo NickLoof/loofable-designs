@@ -1,3 +1,4 @@
+import Analytics from "./Analytics";
 import Seo from "./Seo";
 import './App.css'
 import Home  from "./pages/Home";
@@ -13,7 +14,7 @@ import { InternationalApp, isInternational } from "./international/International
 
 function App() {
   const international = isInternational();
-  return <><Seo international={international}/>{international ? <InternationalApp/> : <GermanApp/>}</>;
+  return <><Seo international={international}/>{international ? <InternationalApp/> : <GermanApp/>}<Analytics international={international}/></>;
 }
 
 function GermanApp() {

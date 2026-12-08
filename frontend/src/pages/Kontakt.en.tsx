@@ -1,3 +1,4 @@
+import { trackConversion } from "../Analytics";
 import "./Kontakt.css";
 import { useState, useEffect } from "react";
 import { useLocation } from "react-router-dom";
@@ -135,6 +136,7 @@ function Contact () {
         const url = "/api/inquiries/quick";
         const response = await fetch(url, {method: "POST", headers: {"Content-Type":"application/json"}, body: JSON.stringify(quickFormData)})
         if (response.ok){
+            trackConversion("quick-inquiry-success");
             setContactForm({
                 firstName: "",
                 lastName: "",
@@ -276,6 +278,7 @@ function Contact () {
         const data = await response.json();
         console.log(data);
         if (response.ok){
+            trackConversion("project-inquiry-success");
             setToast({
                 message: "Project inquiry sent successfully!",
                 type: "success"
