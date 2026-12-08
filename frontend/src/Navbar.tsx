@@ -52,7 +52,9 @@ function Navbar () {
         <nav className="navbar">
             <div className="navbar-logo-links">
                 <div className="navbar-logo-container">
-                    <img className="navbar-logo" src={logo} alt="Loofable Designs"/>
+                    <Link to="/" className="de-logo-home" aria-label="Loofable Designs – Startseite" onClick={() => { window.scrollTo(0, 0); setNavbarMenuOpen(false); }}>
+                        <img className="navbar-logo" src={logo} alt="Loofable Designs"/>
+                    </Link>
                 </div>
                 <div className="nav-links">
                     <ul>

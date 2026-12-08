@@ -24,3 +24,8 @@
 .footer-container .de-publishing { color:#e4bd80; background:#30271b; }
 .footer-container .de-games { color:#c4ace9; background:#2b2239; }
 .footer-container .de-discover-links a:hover { background:#ffffff16; }
+
+/* Clickable German logo; retain existing container sizing. */
+.navbar .de-logo-home { display:block; width:100%; cursor:pointer; text-decoration:none; transition:filter .2s ease; }
+.navbar .de-logo-home:hover { filter:brightness(1.12); }
+.navbar .de-logo-home:focus-visible { outline:2px solid #a0d4ad; outline-offset:3px; border-radius:4px; }
