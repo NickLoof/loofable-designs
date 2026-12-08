@@ -46,6 +46,7 @@ export const books: Book[] = [
     "/publishing/moonbriar-preview-04.webp",
     "/publishing/moonbriar-preview-05.webp",
     "/publishing/moonbriar-preview-06.webp"
-  ]
+  ],
+  "asin": "B0HV7ZD8BH"
 }
 ];
