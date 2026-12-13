@@ -48,5 +48,22 @@ export const books: Book[] = [
     "/publishing/moonbriar-preview-06.webp"
   ],
   "asin": "B0HV7ZD8BH"
+},
+{
+  "slug": "buttonpaw-lane",
+  "title": "The Pets of Buttonpaw Lane",
+  "audience": "Bold & easy animal coloring book",
+  "description":
+    "Welcome to Buttonpaw Lane! Meet six adorable animal families and explore their cozy everyday adventures. Enjoy 40 bold and easy coloring illustrations, with a tiny hidden button waiting to be discovered in every scene.",
+  "cover": "/publishing/buttonpaw-cover.webp",
+  "previews": [
+    "/publishing/buttonpaw-preview-01.webp",
+    "/publishing/buttonpaw-preview-02.webp",
+    "/publishing/buttonpaw-preview-03.webp",
+    "/publishing/buttonpaw-preview-04.webp",
+    "/publishing/buttonpaw-preview-05.webp",
+    "/publishing/buttonpaw-preview-06.webp"
+  ],
+  "asin": "B0HVY4ZHCL"
 }
 ];

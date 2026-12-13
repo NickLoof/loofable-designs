@@ -13,7 +13,11 @@ import Layout from './Layout';
 import { InternationalApp, isInternational } from "./international/InternationalApp";
 
 function App() {
-  const international = isInternational();
+  // For international testing
+const international = import.meta.env.DEV || isInternational();
+
+// For German testing
+// const international = !import.meta.env.DEV && isInternational();
   return <><Seo international={international}/>{international ? <InternationalApp/> : <GermanApp/>}<Analytics international={international}/></>;
 }
 
