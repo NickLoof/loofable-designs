@@ -65,5 +65,21 @@ export const books: Book[] = [
     "/publishing/buttonpaw-preview-06.webp"
   ],
   "asin": "B0HVY4ZHCL"
+},
+{
+  "slug": "the-oddlings-of-bumblegloom",
+  "title": "The Oddlings of Bumblegloom",
+  "audience": "Cute & spooky fantasy coloring book",
+  "description": "Discover the whimsical world of Bumblegloom and meet eight adorable little monsters. Explore magical cottages, cozy adventures and playful mysteries across 40 bold and easy coloring illustrations, with a tiny hidden eyeball charm waiting to be discovered in every scene.",
+  "cover": "/publishing/bumblegloom-cover.webp",
+  "previews": [
+    "/publishing/bumblegloom-preview-01.webp",
+    "/publishing/bumblegloom-preview-02.webp",
+    "/publishing/bumblegloom-preview-03.webp",
+    "/publishing/bumblegloom-preview-04.webp",
+    "/publishing/bumblegloom-preview-05.webp",
+    "/publishing/bumblegloom-preview-06.webp"
+  ],
+  "asin": "B0HVYPV6L3"
 }
 ];
