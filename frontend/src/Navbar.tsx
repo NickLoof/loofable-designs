@@ -68,12 +68,13 @@ function Navbar () {
                         className={location.pathname === "/" && activeSection === "live-demo"?"active":""}>Live-Demo</Link></li>
                         <li><Link to="/#prozess"
                         className={location.pathname === "/" && activeSection === "prozess"?"active":""}>Prozess</Link></li>
-                        <li><Link to="/preise" className={location.pathname === "/preise" ? "active" : ""}>Preise</Link></li>
+                        <li><a href="https://loofable-designs.com/games">Spiele ↗</a></li>
+<li><Link to="/preise" className={location.pathname === "/preise" ? "active" : ""}>Preise</Link></li>
                     </ul>
                 </div>
             </div>
             <div className="navbar-mobile-button-container">
-                <div className="de-crosslinks"><a href="https://loofable-designs.com/" className="de-international"><Globe size={16} aria-hidden="true"/> International</a><a href="https://loofable-designs.com/webdesign" lang="en" aria-label="English WebStudio" className="de-language">EN</a></div>
+                <div className="de-crosslinks"><a href="https://loofable-designs.com/" className="de-international"><Globe size={16} aria-hidden="true"/> International</a><a href={window.location.pathname.startsWith('/games')?(['localhost','127.0.0.1'].includes(window.location.hostname)?window.location.pathname+'?site=international':'https://loofable-designs.com'+window.location.pathname):'https://loofable-designs.com/webdesign'} lang="en"  aria-label={window.location.pathname.startsWith("/games")?"English Games":"English WebStudio"} className="de-language">EN</a></div>
                 <Link to="/kontakt" className="navbar-button">Kostenloses Angebot</Link>
                 <button className="navbar-menu-button-container" onClick={() => setNavbarMenuOpen(!navbarMenuOpen)}>{navbarMenuOpen
                 ?<X size={50} className="navbar-menu-x"/>
@@ -94,9 +95,10 @@ function Navbar () {
                                     className={location.pathname === "/" && activeSection === "live-demo"?"active":""}>Live-Demo</Link></li>
                                     <li><Link to="/#prozess" onClick={() => setNavbarMenuOpen(false)} 
                                     className={location.pathname === "/" && activeSection === "prozess"?"active":""}>Prozess</Link></li>
-                                    <li><Link to="/preise" onClick={() => setNavbarMenuOpen(false)}  className={location.pathname === "/preise" ? "active" : ""}>Preise</Link></li>
+                                    <li><a href="https://loofable-designs.com/games" onClick={() => setNavbarMenuOpen(false)}>Spiele ↗</a></li>
+<li><Link to="/preise" onClick={() => setNavbarMenuOpen(false)}  className={location.pathname === "/preise" ? "active" : ""}>Preise</Link></li>
                                     <li><a href="https://loofable-designs.com/">International ↗</a></li>
-                                    <li><a href="https://loofable-designs.com/webdesign" lang="en">English WebStudio ↗</a></li>
+                                    <li><a href={window.location.pathname.startsWith('/games')?(['localhost','127.0.0.1'].includes(window.location.hostname)?window.location.pathname+'?site=international':'https://loofable-designs.com'+window.location.pathname):'https://loofable-designs.com/webdesign'} lang="en" >{window.location.pathname.startsWith('/games')?'English Games':'English WebStudio ↗'}</a></li>
                                 </ul>
                             </div>
                         </div>

@@ -1,0 +1,97 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> vite-project@0.0.0 build
+> tsc -b && vite build && node seo/generate.mjs
+
+vite v8.3.4 building client environment for production...
+transforming...
+✓ 2031 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                             0.75 kB │ gzip:   0.44 kB
+dist/assets/Chillax-Regular-YCj44Gae.woff2                 21.65 kB
+dist/assets/Chillax-Semibold-BRFxqlbj.woff2                22.77 kB
+dist/assets/Chillax-Medium-DtfbXDu6.woff2                  22.92 kB
+dist/assets/Chillax-Light-MEEoBTD3.woff2                   23.00 kB
+dist/assets/Satoshi-Regular-CAdxhaPe.woff2                 27.18 kB
+dist/assets/Satoshi-Medium-GkA34YXu.woff2                  27.26 kB
+dist/assets/icon-designs-Ckkl5Did.svg                      36.14 kB │ gzip:   4.13 kB
+dist/assets/icon-webstudio-Sk98gpHM.svg                    36.14 kB │ gzip:   4.12 kB
+dist/assets/icon-publishing-DD6eRj3Y.svg                   41.17 kB │ gzip:   4.85 kB
+dist/assets/icon-games-DvOEtAJL.svg                        41.76 kB │ gzip:   5.07 kB
+dist/assets/antica tavola logo-ACtBHEMq.png                44.94 kB
+dist/assets/loofable-designs-logo-3d-CVYkvRqD.svg          49.64 kB │ gzip:   6.72 kB
+dist/assets/loofable-designs-eGIyi7pQ.svg                  49.80 kB │ gzip:   7.08 kB
+dist/assets/loofable-webstudio-D0zYPtZI.svg                51.88 kB │ gzip:   7.55 kB
+dist/assets/loofable-games-tBxROspg.svg                    54.15 kB │ gzip:   7.40 kB
+dist/assets/loofable-publishing-DeSJLxuT.svg               55.35 kB │ gzip:   7.80 kB
+dist/assets/Barlow-Medium-DYkmydED.ttf                     98.24 kB
+dist/assets/Barlow-Regular-DgxWDqdj.ttf                    98.81 kB
+dist/assets/Barlow-SemiBold-DrfcEYX2.ttf                  103.01 kB
+dist/assets/weekendDuffel-DLZnYeyZ.png                    122.43 kB
+dist/assets/pathfinderBackpack-Cm_Ufwmk.png               132.35 kB
+dist/assets/alpineFleece-DlncC6Yf.png                     132.37 kB
+dist/assets/beaconLantern-Db1v92A9.png                    132.72 kB
+dist/assets/summitThermos-Caex8yuo.png                    133.84 kB
+dist/assets/summitDaypack-DYuv-qfL.png                    134.44 kB
+dist/assets/trailBottle-DvnEFXN7.png                      134.50 kB
+dist/assets/ridgeCap-zVxIq2BP.png                         135.73 kB
+dist/assets/explorerTee-DvpABuCV.png                      136.43 kB
+dist/assets/campfireMug-CW9dBDIx.png                      137.49 kB
+dist/assets/trailOrganizer-BDjmmNtO.png                   139.35 kB
+dist/assets/basecampBlanket-BtjcIAaE.png                  142.00 kB
+dist/assets/italian-pizza-xDSFIov1.png                    188.96 kB
+dist/assets/wine-and-cheese-CKtTzDU9.png                  192.29 kB
+dist/assets/pasta-cZwGgvOq.png                            211.26 kB
+dist/assets/lasagna-D5yeMw0b.png                          255.15 kB
+dist/assets/tiramisu2-opjlgwgY.png                        259.70 kB
+dist/assets/wine-cheese-procciutto-ByV6kqJr.png           260.00 kB
+dist/assets/pasta-del-mar-CvoA9ueq.png                    268.59 kB
+dist/assets/tiramisu-DEDou9h8.png                         276.12 kB
+dist/assets/northbound-logo-DHjcLOe6.svg                  295.87 kB │ gzip: 118.62 kB
+dist/assets/vorher2-CrAvEBCk.png                          297.99 kB
+dist/assets/nachher2-D4Ci_aJf.png                         298.97 kB
+dist/assets/vorher1-BnTQ1KBg.png                          299.85 kB
+dist/assets/nachher1-Dd7r7j3M.png                         301.75 kB
+dist/assets/inside-dining-with-olive-tree-BIR3rPJx.png    304.43 kB
+dist/assets/outside-dining-with-wineglass-1QCXjk19.png    305.66 kB
+dist/assets/inside-dining-with-wineglass-BplRhD-_.png     326.81 kB
+dist/assets/appetizer-tomato-cheese-Cfza0edq.png          328.38 kB
+dist/assets/nachher3-32Gphv29.png                         336.37 kB
+dist/assets/vorher3-eeQndh64.png                          342.11 kB
+dist/assets/pepper-pasta-CBU5Q1r4.png                     349.96 kB
+dist/assets/margherita-pizza-B8GSP7yx.png                 375.44 kB
+dist/assets/nordwerk-logo-C4fRKObv.svg                    456.78 kB │ gzip: 159.05 kB
+dist/assets/category-outdoor-camping-Cba7oIrS.png         461.49 kB
+dist/assets/category-bottles-BucZqSHa.png                 464.48 kB
+dist/assets/category-backpacks-Bj8zZmyv.png               493.70 kB
+dist/assets/category-accessories-rZDvvxXC.png             498.38 kB
+dist/assets/CormorantGaramond-Regular-BtKDB5pG.ttf        666.63 kB
+dist/assets/CormorantGaramond-Medium-BlCyJZoz.ttf         666.86 kB
+dist/assets/renovierung-DGbGt4vj.png                      692.26 kB
+dist/assets/innenausbau-BptyMEQo.png                      726.48 kB
+dist/assets/sanierung-DAZ6HLss.png                      1,015.11 kB
+dist/assets/von-der-idee-zur-webseite-CKMOwFYN.png      1,187.37 kB
+dist/assets/team-v0wAX7U9.png                           1,266.19 kB
+dist/assets/promo-image-BRJsYB6G.png                    1,830.88 kB
+dist/assets/rustic-italian-pasta-making-BWfn1k3W.png    2,189.48 kB
+dist/assets/hero-background-CuQemrOt.png                2,418.43 kB
+dist/assets/hero-D9w77uRI.png                           2,576.20 kB
+dist/assets/index-BXJR2nLr.css                            139.56 kB │ gzip:  23.96 kB
+dist/assets/index-Bw0eDErn.js                             643.66 kB │ gzip: 169.73 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 687ms
+Generated domain-specific HTML metadata for all configured routes.
+npm notice
+npm notice New major version of npm available! 11.21.3 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
+en 16 game pages verified
+de 16 German game routes absent
+Public media formats verified

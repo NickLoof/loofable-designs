@@ -1,0 +1,213 @@
+#lgames{display:block;width:100%;max-width:none;min-width:0;background:radial-gradient(ellipse at 20% 5%,#362441,transparent 58%),#14111d;color:#faf1e4;font:500 17px/1.65 Satoshi,Arial,sans-serif;text-align:left;overflow-wrap:anywhere;isolation:isolate}
+#lgames *{box-sizing:border-box;min-width:0}
+#lgames :is(header,section,article,footer,figure,div,picture){position:relative;inset:auto;width:auto;height:auto;max-width:none;padding:0;margin:0;background:none;border:0;text-align:left}
+#lgames .wrap{width:min(90%,1120px);margin:auto;padding:36px 0 64px}
+#lgames :is(h1,h2){font:500 clamp(31px,3vw,46px)/1.1 Georgia,serif;letter-spacing:-.03em;color:#fff4e1;text-align:left;margin:24px 0 18px;max-width:none}
+#lgames h1{font-size:clamp(35px,4vw,62px)}
+#lgames header{display:block;text-align:center;padding:12px 0 30px}
+#lgames header h1{text-align:center;margin-top:12px}
+#lgames em{color:#d5b6f9}
+#lgames small{font:bold 12px/1.5 Satoshi,Arial;letter-spacing:.16em;text-transform:uppercase;color:#efc287}
+#lgames p{font:inherit;line-height:1.75;color:#dfd7e8;margin:18px 0 26px;max-width:76ch;text-align:left}
+#lgames img,#lgames video{display:block;position:static;width:100%;max-width:100%;height:auto;max-height:none;object-fit:contain;border-radius:16px;margin:0}
+#lgames video{background:#0d0a11;aspect-ratio:16/9}
+#lgames .mist{border-radius:0;width:100%;height:clamp(170px,23vw,380px);object-fit:cover}
+#lgames .panorama{background:#100d18;overflow:hidden}
+#lgames .panorama img:first-child{width:min(100%,1400px);margin:auto;aspect-ratio:3.25;object-fit:cover;object-position:center 40%;border-radius:0;mask-image:linear-gradient(90deg,transparent,#000 16% 84%,transparent)}
+#lgames .panorama .mark{position:absolute;width:min(55%,730px);left:50%;bottom:6%;transform:translateX(-50%);filter:drop-shadow(0 3px 4px #000) drop-shadow(0 0 16px #100914);border-radius:0}
+#lgames a{display:inline-flex;align-items:center;width:auto;height:auto;max-width:100%;color:#dfc4ff;text-decoration:none;font:inherit;gap:6px;padding:0;margin:0;border:0;white-space:normal}
+#lgames a:hover{color:#ffdc9b}
+#lgames :focus-visible{outline:3px solid #ffc978;outline-offset:3px}
+#lgames .feature,#lgames .pair,#lgames .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;gap:clamp(20px,3vw,44px);margin:28px 0 48px}
+#lgames .feature{grid-template-columns:1.42fr 1fr;border:1px solid #634f6b;background:linear-gradient(135deg,#352d41,#221c31);padding:clamp(15px,2vw,30px);border-radius:24px}
+#lgames .feature h2{margin-top:10px}
+#lgames .feature img{min-height:290px;object-fit:cover}
+#lgames .tiles{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:22px;align-items:stretch}
+#lgames .tile{display:flex;flex-direction:column;align-items:stretch;border:1px solid #51425e;background:#231e30;border-radius:18px;padding:0 0 24px;overflow:hidden;transition:border-color .2s}
+#lgames .tile:hover{border-color:#f4cd94}
+#lgames .tile img{aspect-ratio:16/9;object-fit:cover;border-radius:0;margin-bottom:12px}
+#lgames .tile strong{font:500 26px/1.2 Georgia;color:#ffe5bd;margin:0 20px}
+#lgames .tile span{color:#ded3ec;margin:0 20px;font-size:16px}
+#lgames .row,#lgames .links,#lgames footer,#lgames .crumb{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+#lgames .row :is(h1,h2){margin-right:auto}
+#lgames .row{margin:14px 0}
+#lgames footer,#lgames .links{border-top:1px solid #463c53;padding-top:24px;margin-top:44px;gap:15px 28px}
+#lgames .release{background:#2b2239;border:1px solid #544260;padding:22px;border-radius:18px}
+#lgames .gold,#lgames button{display:inline-flex;align-items:center;justify-content:center;cursor:pointer;background:#f6cb90;color:#211827;font:bold 16px/1.4 Satoshi,Arial;border-radius:30px;padding:13px 22px;white-space:normal;border:none}
+#lgames .gold:hover,#lgames button:hover{background:#ffe5bb;color:#211827}
+#lgames button:disabled{background:#433652;color:#eee3fc;cursor:default}
+#lgames .rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 0 20px;scrollbar-color:#b994de #292333}
+#lgames .rail figure{flex:0 0 74%;scroll-snap-align:start}
+#lgames .rail img{aspect-ratio:16/9;object-fit:cover}
+#lgames figcaption{font-size:15px;color:#dfcbe8;margin-top:10px}
+@media(max-width:850px){#lgames .feature,#lgames .pair{grid-template-columns:1fr}#lgames .feature img{min-height:0}#lgames .panorama img:first-child{aspect-ratio:1.9}#lgames .panorama .mark{width:80%}#lgames .wrap{padding-top:22px}#lgames .rail figure{flex-basis:90%}#lgames button{padding:10px 15px}#lgames header{padding-bottom:6px}}
+@media(max-width:520px){#lgames .mist{height:39vw}#lgames .row h2{font-size:26px}#lgames .row{gap:8px}#lgames .crumb{font-size:15px}}
+#lgames .lead{max-width:780px;margin:-20px auto 42px;text-align:center}
+#lgames .lead p{margin:0 auto 15px}
+#lgames .ink{color:#ffd69e;border-bottom:1px solid #977452}
+#lgames .notes{display:grid;margin-bottom:64px}
+#lgames .notes a,#lgames summary{padding:18px 0;border-bottom:1px solid #645176;cursor:pointer;color:#ecd5ff}
+#lgames details{margin:38px 0}
+#lgames .rail{gap:0;scrollbar-width:none;padding-bottom:0}
+#lgames .rail figure{flex:0 0 100%;text-align:center}
+#lgames .dots{display:flex;justify-content:center;flex-wrap:wrap;margin:8px 0 42px}
+#lgames .dots button{border:0;background:transparent;width:30px;height:34px;padding:0}
+#lgames .dots button:before{content:'';border-radius:50%;width:8px;height:8px;background:#a189ba}
+#lgames .dots button[aria-current=true]:before{background:#ffcf80;width:13px;height:13px}
+#lgames .tile{background:none;border:none;border-radius:0;padding:0 0 12px}
+#lgames .tile strong,#lgames .tile span{margin:0}
+#lgames .tile img{border-radius:10px;transition:filter .25s ease}
+#lgames .tile:hover img{filter:brightness(1.16)}
+#lgames .tile:hover strong{text-decoration:underline}
+#lgames .feature{background:none;border:0;padding:26px 0;border-block:1px solid #4d3e60;border-radius:0}
+#lgames .feature img{min-height:0}
+#lgames .panorama .mark{width:min(51%,685px);filter:drop-shadow(0 3px 4px #000) drop-shadow(0 0 9px #0f0919) drop-shadow(0 0 18px #241729)}
+#lgames .panorama:before{content:'';position:absolute;inset:0;z-index:0;background:linear-gradient(transparent 45%,#14111d)}
+#lgames .pair figure img{max-height:420px;object-fit:contain}
+#lgames .wrap>figure img{max-height:610px}
+#lgames .wrap>figure{margin-block:28px}
+#lgames .wrap>p{font-size:clamp(17px,1.3vw,20px)}
+#lgames .wrap>h2{margin-top:48px}
+#lgames .wrap>h1{margin-top:24px}
+#lgames .wrap>.release{border:0;border-left:3px solid #e6b16b;border-radius:0;background:linear-gradient(90deg,#4b3448,transparent)}
+#lgames .release p{margin-block:8px}
+#lgames .row .gold+.gold{background:none;color:#f8cf95;border:1px solid #ad8e75}
+#lgames .row .gold+.gold:hover{background:#473442}
+#lgames .links a{font-size:16px}
+@media(min-width:851px){#lgames .tiles:has(>.tile:nth-child(4)){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px}}
+@media(max-width:600px){#lgames .dots button{width:24px}#lgames .panorama .mark{width:85%}#lgames .row h2{flex:1}#lgames .lead{margin-top:0}#lgames .pair{margin-block:20px}#lgames .wrap>h2{margin-top:34px}}
+@media(prefers-reduced-motion:no-preference){#lgames .panorama img:first-child{animation:lg-fade 1.15s ease-out}@keyframes lg-fade{from{opacity:.55}to{opacity:1}}}
+
+/* Studio banner keeps the complete original artwork at every width. */
+#lgames .mist{width:100%;height:auto;max-height:430px;aspect-ratio:1600/562;object-fit:contain;background:#130e1d}
+#lgames .wrap{padding-top:clamp(20px,3vw,40px)}
+#lgames .lead{margin:0 auto 32px}
+#lgames header{padding:0 0 2px}
+#lgames header h1{margin:8px 0 14px}
+#lgames .demo-call{margin-top:8px;box-shadow:0 4px 36px #f4bc6d22}
+#lgames .feature{margin-top:10px}
+#lgames .feature picture{display:block}
+#lgames .feature img{object-fit:contain}
+#lgames .subnav{display:flex;flex-flow:row wrap;position:static;align-items:center;justify-content:center;gap:4px 28px;width:100%;height:auto;max-width:none;padding:0 0 15px;margin:0 0 18px;background:transparent;border-bottom:1px solid #554566}
+#lgames .subnav a{min-height:44px;font-weight:650;letter-spacing:.01em;color:#e3d6ec;border-bottom:2px solid transparent}
+#lgames .subnav a:is(:hover,[aria-current]){color:#ffd89a;border-color:#e9b470}
+#lgames .crumb{font-size:15px;gap:4px 10px}
+#lgames .crumb a{min-height:30px}
+#lgames .row{gap:12px}
+#lgames .row .gold{min-height:48px}
+#lgames .gold:focus-visible,#lgames button:focus-visible{outline-offset:3px}
+#lgames .person img{background:radial-gradient(ellipse,#44334d,#17131e);object-fit:contain}
+#lgames .tile.person{align-items:center;text-align:center}
+#lgames .tile.person img{height:clamp(190px,24vw,280px);aspect-ratio:auto}
+#lgames figure img{background:#191420}
+#lgames figure{margin-block:0}
+#lgames .gallery{margin-block:44px}
+#lgames .gallery .row button{width:46px;height:46px;padding:0;font-size:23px}
+#lgames .gallery button.expand{display:block;position:relative;padding:0;background:#100e16;border-radius:12px;width:100%;overflow:hidden}
+#lgames .gallery button.expand:focus-visible{outline-offset:-4px}
+#lgames .expand span{position:absolute;bottom:12px;right:12px;background:#100d19eb;color:#fff4db;font-size:14px;padding:8px 14px;border:1px solid #dfb77b80;border-radius:22px}
+#lgames .gallery .rail img{height:auto;max-height:66vh;aspect-ratio:16/9;object-fit:contain}
+#lgames .gallery .rail{scrollbar-width:none;overscroll-behavior-x:contain}
+#lgames .caption{margin-top:12px;text-align:center;color:#e9d8bd}
+#lgames .dots{margin:0 auto}
+#lgames .dots button{width:40px;height:44px}
+#lgames dialog{border:0;padding:0;background:#0e0a14fa;color:#fff3dc;max-width:none;max-height:none;width:100vw;height:100dvh;margin:0;overscroll-behavior:contain}
+#lgames dialog::backdrop{background:#100c15}
+#lgames .viewer{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;height:100%;padding:16px}
+#lgames .viewer img{width:100%;object-fit:contain;min-height:0;max-height:calc(100dvh - 146px)}
+#lgames .viewer .row{margin:0}
+#lgames .viewer .row button:last-child{width:auto;padding:0 20px;font-size:16px}
+#lgames .panorama img:first-child{aspect-ratio:3;object-position:center 42%}
+#lgames .panorama .mark{width:min(47%,620px)}
+#lgames .pair .tile{margin:0}
+#lgames details summary{color:#ecd7fb;min-height:46px}
+#lgames .wrap>.release{margin:22px 0 28px}
+#lgames .release small{font-size:14px}
+#lgames .wrap>figure img{background:transparent}
+#lgames :is(.subnav a,.gold){transition:background .2s,color .2s,border-color .2s}
+@media(max-width:850px){
+ #lgames .panorama img:first-child{aspect-ratio:2}
+ #lgames .panorama .mark{width:72%}
+ #lgames .subnav{gap:0 18px}
+ #lgames .subnav a{font-size:16px}
+ #lgames .wrap>h2{margin-top:32px}
+ #lgames .feature picture{max-width:570px;margin:auto}
+ #lgames .feature{gap:14px}
+ #lgames .tile.person img{height:230px}
+}
+@media(max-width:560px){
+ #lgames .mist{max-height:none}
+ #lgames .wrap{width:91%;padding-top:16px}
+ #lgames .subnav{gap:0 16px;margin-bottom:12px;padding-bottom:8px}
+ #lgames .subnav a{min-height:38px;font-size:15px}
+ #lgames .row .gold{width:100%}
+ #lgames .gallery .row{gap:6px}
+ #lgames .gallery .row h2{font-size:24px}
+ #lgames .feature img{max-height:440px}
+ #lgames .expand span{bottom:6px;right:6px;padding:5px 9px;font-size:12px}
+ #lgames .crumb{font-size:14px}
+ #lgames .viewer{padding:8px}
+ #lgames .gallery .row button{width:42px;height:42px}
+ #lgames .gallery .viewer .row button:last-child{width:auto}
+}
+@media(prefers-reduced-motion:reduce){
+ #lgames *,#lgames *::before,#lgames *::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+ html:has(#lgames){scroll-behavior:auto!important}
+}
+#lgames .panorama img:first-child[src$="/story09.webp"]{aspect-ratio:3/2;max-width:900px;object-fit:contain;mask-image:none}
+#lgames .panorama img[src$="/story09.webp"] + .mark{position:relative;display:block;left:auto;bottom:auto;transform:none;margin:1rem auto}
+
+/* Keep notices separate from preceding action buttons. */
+#lgames .media-note,#lgames .gold + small {display:block;margin-top:20px}
+#lgames .planned-features {align-items:stretch;gap:18px;margin-block:28px 44px}
+#lgames .planned-features>div {border:1px solid #ffffff24;background:#ffffff06;border-radius:14px;padding:22px}
+#lgames .planned-features h2 {font-size:clamp(24px,2.4vw,32px);margin:0 0 12px}
+#lgames .planned-features p {margin:0}
+
+/* V1.7 editorial hero: one title, distinct approved art, actions above the fold. */
+#lgames .game-hero{position:relative;display:grid;grid-template-columns: minmax(0, 1fr) minmax(0,1fr);align-items:center;min-height: clamp(440px,39vw,580px);background:#191321;overflow:hidden;border-bottom:1px solid #554566}
+#lgames .game-hero .hero-art{position:absolute;inset:0 0 0 37%;overflow:hidden;width:auto;height:100%}
+#lgames .game-hero .hero-art img{width:100%;height:100%;object-fit:cover;object-position:center;border-radius:0}
+#lgames .game-hero .hero-art:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#191321 0%,#191321e0 9%,#19132140 37%,transparent 62%),linear-gradient(0deg,#191321d9,transparent 23%);pointer-events:none}
+#lgames .game-hero .hero-copy{grid-column:1;z-index:1;width:100%;margin:0;padding:clamp(30px,5vw,76px) clamp(12px,2vw,30px) clamp(38px,5vw,76px) max(5vw,calc((100vw - 1200px)/2));max-width:none}
+#lgames .game-hero .hero-copy small{display:block;color:#f6cb90;letter-spacing:.11em}
+#lgames .game-hero .hero-copy h1{margin:18px 0 12px;font-size:clamp(42px,4.2vw,68px);overflow-wrap:normal;word-break:normal;hyphens:none;text-wrap:balance;max-width:560px}
+#lgames .hero-copy .logo-heading img{width:min(100%,520px);border-radius:0;filter:drop-shadow(0 3px 7px #0008)}
+#lgames .hero-copy p{margin:12px 0 18px;font-size:clamp(16px,1.25vw,19px);max-width:49ch}
+#lgames .hero-copy .hero-tagline{font:500 clamp(23px,2.4vw,36px)/1.22 Georgia,serif;color:#fff4e1;letter-spacing:-.02em;max-width:23ch}
+#lgames .hero-copy .row{margin-top:24px;gap:10px}
+#lgames .hero-credit{position:absolute;bottom:15px;right:max(4vw,calc((100vw - 1200px)/2));font-size:13px;color:#f2e7d4;text-shadow:0 1px 5px #000;z-index:1}
+#lgames .asset-caption{display:block;font-size:13px;color:#cbb6dc;margin-top:8px}
+#lgames .planned-features{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+#lgames .planned-features>div{background:transparent;border:0;border-top:1px solid #5b4868;padding:22px 0}
+#lgames .planned-features figure{margin:0 0 16px}
+#lgames .planned-features figure img{aspect-ratio:16/9;object-fit:contain}
+#lgames .planned-features figure figcaption{font-size:13px}
+#lgames .media-nav{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px;margin:20px 0 30px;padding-bottom:15px;border-bottom:1px solid #554566}
+#lgames .media-nav .gold{background:none;color:#f8cf95;padding:0;border-radius:0;font:inherit}
+#lgames .media-nav a{min-height:44px}
+#lgames :is(h1,h2,[id="gameplay-clips"],[id="gameplay-images"]){scroll-margin-top:115px}
+#lgames .portrait-pair{align-items:center}
+#lgames .portrait-pair img{max-height:400px;object-fit:contain}
+#lgames .tile:has(img[src*="06_Actual_Godot_Screenshot"]) img{object-fit:contain}
+@media(max-width:850px){
+ #lgames .game-hero{min-height:435px;grid-template-columns: minmax(0,1fr) minmax(0,.8fr)}
+ #lgames .game-hero .hero-art{left:34%}
+ #lgames .game-hero .hero-copy{padding:30px 16px 40px 5vw}
+}
+@media(max-width:640px){
+ #lgames .game-hero{display:flex;min-height:0;flex-direction:column;align-items:stretch}
+ #lgames .game-hero .hero-art{position:relative;inset:auto;width:100%;height:clamp(200px,55vw,350px)}
+ #lgames .game-hero .hero-art img{object-position:center}
+ #lgames .game-hero .hero-art:after{background:linear-gradient(0deg,#191321,transparent 35%)}
+ #lgames .game-hero .hero-copy{padding:0 5vw 25px;margin:-12px 0 0;max-width:none;position:relative;overflow-wrap:normal}
+ #lgames .game-hero .hero-copy h1{font-size:clamp(38px,10vw,44px);margin:12px 0}
+ #lgames .hero-copy .logo-heading img{max-width:340px}
+ #lgames .hero-copy .hero-tagline{font-size:26px;margin:12px 0}
+ #lgames .hero-copy p{font-size:16px;line-height:1.55}
+ #lgames .hero-copy .row{margin-top:16px}
+ #lgames .hero-credit{position:relative;bottom:auto;right:auto;padding:0 5vw 16px;font-size:12px}
+ #lgames .planned-features{grid-template-columns:1fr}
+ #lgames .media-nav{gap:4px 16px}
+ #lgames .hero-copy .row .gold{width:auto;flex:1}
+}

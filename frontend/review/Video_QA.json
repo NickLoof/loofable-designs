@@ -1,0 +1,26 @@
+[
+  {
+    "filename": "trailer.mp4",
+    "duration": "44.300000",
+    "frames": "1329",
+    "audio_hash_identical": true,
+    "full_decode_passed": true,
+    "sha256": "479575d1c43a898565d47ab208367d6b4aa5aa429d4be780a2b5ed02cf9d9719"
+  },
+  {
+    "filename": "trailer_clean.mp4",
+    "duration": "44.300000",
+    "frames": "1329",
+    "audio_hash_identical": true,
+    "full_decode_passed": true,
+    "sha256": "271bf447ff66e3f195a53a6d5e4dfd57a17705d71e73b62104b59dfcf29ea5ee"
+  },
+  {
+    "filename": "gameplay_showcase.mp4",
+    "duration": "76.133333",
+    "frames": "2284",
+    "audio_hash_identical": true,
+    "full_decode_passed": true,
+    "sha256": "448058a7c85757a7c0f3354e6b0cf60e64ee1c88170e52bf8d082b04c430bdff"
+  }
+]

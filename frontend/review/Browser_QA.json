@@ -1,0 +1,312 @@
+{
+  "heading_viewports": [
+    {
+      "viewport": 320,
+      "width": 288,
+      "words": [
+        [
+          "The",
+          1,
+          true
+        ],
+        [
+          "Graveyard",
+          1,
+          true
+        ],
+        [
+          "Demo",
+          1,
+          true
+        ]
+      ],
+      "noOverflow": true
+    },
+    {
+      "viewport": 390,
+      "width": 351,
+      "words": [
+        [
+          "The",
+          1,
+          true
+        ],
+        [
+          "Graveyard",
+          1,
+          true
+        ],
+        [
+          "Demo",
+          1,
+          true
+        ]
+      ],
+      "noOverflow": true
+    },
+    {
+      "viewport": 640,
+      "width": 560,
+      "words": [
+        [
+          "The",
+          1,
+          true
+        ],
+        [
+          "Graveyard",
+          1,
+          true
+        ],
+        [
+          "Demo",
+          1,
+          true
+        ]
+      ],
+      "noOverflow": true
+    },
+    {
+      "viewport": 641,
+      "width": 308.0625,
+      "words": [
+        [
+          "The",
+          1,
+          true
+        ],
+        [
+          "Graveyard",
+          1,
+          true
+        ],
+        [
+          "Demo",
+          1,
+          true
+        ]
+      ],
+      "noOverflow": true
+    },
+    {
+      "viewport": 768,
+      "width": 372.265625,
+      "words": [
+        [
+          "The",
+          1,
+          true
+        ],
+        [
+          "Graveyard",
+          1,
+          true
+        ],
+        [
+          "Demo",
+          1,
+          true
+        ]
+      ],
+      "noOverflow": true
+    },
+    {
+      "viewport": 850,
+      "width": 413.71875,
+      "words": [
+        [
+          "The",
+          1,
+          true
+        ],
+        [
+          "Graveyard",
+          1,
+          true
+        ],
+        [
+          "Demo",
+          1,
+          true
+        ]
+      ],
+      "noOverflow": true
+    },
+    {
+      "viewport": 1024,
+      "width": 440.34375,
+      "words": [
+        [
+          "The",
+          1,
+          true
+        ],
+        [
+          "Graveyard",
+          1,
+          true
+        ],
+        [
+          "Demo",
+          1,
+          true
+        ]
+      ],
+      "noOverflow": true
+    },
+    {
+      "viewport": 1280,
+      "width": 550.40625,
+      "words": [
+        [
+          "The",
+          1,
+          true
+        ],
+        [
+          "Graveyard",
+          1,
+          true
+        ],
+        [
+          "Demo",
+          1,
+          true
+        ]
+      ],
+      "noOverflow": true
+    },
+    {
+      "viewport": 1440,
+      "width": 560,
+      "words": [
+        [
+          "The",
+          1,
+          true
+        ],
+        [
+          "Graveyard",
+          1,
+          true
+        ],
+        [
+          "Demo",
+          1,
+          true
+        ]
+      ],
+      "noOverflow": true
+    },
+    {
+      "viewport": 1596,
+      "width": 560,
+      "words": [
+        [
+          "The",
+          1,
+          true
+        ],
+        [
+          "Graveyard",
+          1,
+          true
+        ],
+        [
+          "Demo",
+          1,
+          true
+        ]
+      ],
+      "noOverflow": true
+    },
+    {
+      "viewport": 1920,
+      "width": 560,
+      "words": [
+        [
+          "The",
+          1,
+          true
+        ],
+        [
+          "Graveyard",
+          1,
+          true
+        ],
+        [
+          "Demo",
+          1,
+          true
+        ]
+      ],
+      "noOverflow": true
+    },
+    {
+      "viewport": 2560,
+      "width": 560,
+      "words": [
+        [
+          "The",
+          1,
+          true
+        ],
+        [
+          "Graveyard",
+          1,
+          true
+        ],
+        [
+          "Demo",
+          1,
+          true
+        ]
+      ],
+      "noOverflow": true
+    },
+    {
+      "viewport": 3440,
+      "width": 560,
+      "words": [
+        [
+          "The",
+          1,
+          true
+        ],
+        [
+          "Graveyard",
+          1,
+          true
+        ],
+        [
+          "Demo",
+          1,
+          true
+        ]
+      ],
+      "noOverflow": true
+    }
+  ],
+  "videos": [
+    {
+      "file": "trailer",
+      "duration": 44.3,
+      "ok": true
+    },
+    {
+      "file": "gameplay_showcase",
+      "duration": 76.133333,
+      "ok": true
+    },
+    {
+      "file": "trailer_clean",
+      "duration": 44.3,
+      "ok": true
+    }
+  ],
+  "cottage": [
+    1920,
+    390
+  ],
+  "errors": []
+}

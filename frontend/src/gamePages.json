@@ -1,0 +1,178 @@
+{
+  "/games": {
+    "en": [
+      "Loofable Games | Loofable Designs",
+      "Discover Nick’s independent studio, its first game The Secrets of Jellytown and the latest development stories."
+    ],
+    "de": [
+      "Loofable Games | Loofable Designs",
+      "Entdecke Nicks Indie-Studio, das erste Spiel The Secrets of Jellytown und aktuelle Einblicke in die Entwicklung."
+    ],
+    "image": "/jellytown/banner.webp"
+  },
+  "/games/jellytown": {
+    "en": [
+      "The Secrets of Jellytown | Loofable Games",
+      "Start a new life in Marmalwick, explore a woodland world and build a jelly business in this cozy 3D adventure and business simulation in development."
+    ],
+    "de": [
+      "The Secrets of Jellytown | Loofable Games",
+      "Begleite Pete, eine junge Holzpuppe, auf dem Weg zum eigenen Geleeladen. Ein gemütliches 3D-Abenteuer mit Wirtschaftssimulation in Entwicklung."
+    ],
+    "image": "/jellytown/jellytown_social_og.webp"
+  },
+  "/games/jellytown/overview": {
+    "en": [
+      "A new life in Marmalwood | The Secrets of Jellytown",
+      "Discover the planned woodland adventure, jelly shop, seasonal life and town stories."
+    ],
+    "de": [
+      "Ein neues Leben in Marmalwood | The Secrets of Jellytown",
+      "Entdecke das geplante Waldabenteuer, den Geleeladen, die Jahreszeiten und Geschichten der Siedlung."
+    ],
+    "image": "/jellytown/jellytown_social_og.webp"
+  },
+  "/games/jellytown/demo": {
+    "en": [
+      "Demos | The Secrets of Jellytown",
+      "The Graveyard Demo is Jellytown’s first standalone public demo. Find out what awaits Pete and check the Windows release status."
+    ],
+    "de": [
+      "Demos | The Secrets of Jellytown",
+      "Die Friedhofs-Demo ist die erste öffentliche Demo von Jellytown. Entdecke, was Pete dort erwartet und wie es um die Windows-Version steht."
+    ],
+    "image": "/jellytown/jellytown_social_og.webp"
+  },
+  "/games/jellytown/graveyard": {
+    "en": [
+      "The Graveyard Demo | The Secrets of Jellytown",
+      "Explore Marmalwick Cemetery in the first public demo of The Secrets of Jellytown. Watch the teaser and check Windows release information."
+    ],
+    "de": [
+      "Die Friedhofs-Demo | The Secrets of Jellytown",
+      "Besuche Silas auf dem alten Friedhof. Hier findest du Teaser, Spielszenen und Informationen zur Windows-Version."
+    ],
+    "image": "/jellytown/jellytown_social_og.webp"
+  },
+  "/games/jellytown/gameplay": {
+    "en": [
+      "Gameplay and media | The Secrets of Jellytown",
+      "See Pete gather wildflowers, walk through the fog and consult his map in footage from the Graveyard Demo."
+    ],
+    "de": [
+      "Spiel und Medien | The Secrets of Jellytown",
+      "Sieh in Spielszenen aus der Friedhofs-Demo, wie Pete Wildblumen sammelt, durch den Nebel streift und sich auf der Karte orientiert."
+    ],
+    "image": "/jellytown/jellytown_social_og.webp"
+  },
+  "/games/jellytown/trailer": {
+    "en": [
+      "Teaser trailer | The Secrets of Jellytown",
+      "Watch the Graveyard Demo teaser featuring Pete, Silas and original music by Nicholas Loof."
+    ],
+    "de": [
+      "Teaser-Trailer | The Secrets of Jellytown",
+      "Sieh dir den Teaser zur Friedhofs-Demo mit Pete, Silas und Musik von Nicholas Loof an."
+    ],
+    "image": "/jellytown/jellytown_social_og.webp"
+  },
+  "/games/jellytown/characters": {
+    "en": [
+      "Characters | The Secrets of Jellytown",
+      "Meet Pete, a wooden puppet starting a new life in Marmalwick, and Silas Briar, the cemetery keeper."
+    ],
+    "de": [
+      "Figuren | The Secrets of Jellytown",
+      "Lerne Pete und Silas Briar, den zurückhaltenden Wärter des Friedhofs von Marmalwick, kennen."
+    ],
+    "image": "/jellytown/jellytown_social_og.webp"
+  },
+  "/games/jellytown/pete": {
+    "en": [
+      "Pete | The Secrets of Jellytown",
+      "Meet Pete and explore his handcrafted wooden puppet design, illustrations and current demo gameplay."
+    ],
+    "de": [
+      "Pete | The Secrets of Jellytown",
+      "Lerne Pete kennen, den Neuankömmling in Marmalwick."
+    ],
+    "image": "/jellytown/jellytown_social_og.webp"
+  },
+  "/games/jellytown/silas": {
+    "en": [
+      "Silas Briar | The Secrets of Jellytown",
+      "Meet Silas Briar, the nighttime keeper of Marmalwick Cemetery, and discover his character model and animations."
+    ],
+    "de": [
+      "Silas Briar | The Secrets of Jellytown",
+      "Lerne den zurückhaltenden Friedhofswärter durch sein Porträt, seinen Tagesablauf und seine Animationen kennen."
+    ],
+    "image": "/jellytown/jellytown_social_og.webp"
+  },
+  "/games/jellytown/studio": {
+    "en": [
+      "Behind the scenes | The Secrets of Jellytown",
+      "Explore the modelling, illustration, weather, music and interface design behind Jellytown."
+    ],
+    "de": [
+      "Hinter den Kulissen | The Secrets of Jellytown",
+      "Einblicke in Modelle, Illustrationen, Wetter, Musik und Menügestaltung von Jellytown."
+    ],
+    "image": "/jellytown/jellytown_social_og.webp"
+  },
+  "/games/jellytown/cottage": {
+    "en": [
+      "The keeper’s cottage | The Secrets of Jellytown",
+      "Explore the finished cottage in current demo gameplay and see detailed views of its Blender model."
+    ],
+    "de": [
+      "Das Haus des Friedhofswärters | The Secrets of Jellytown",
+      "Erkunde das fertige Haus in der aktuellen Demo und entdecke Detailansichten des Blender-Modells."
+    ],
+    "image": "/jellytown/jellytown_social_og.webp"
+  },
+  "/games/jellytown/sketchbook": {
+    "en": [
+      "Pete’s sketchbook | The Secrets of Jellytown",
+      "Explore the current illustrated journal, backpack, map, collections and calendar in the Graveyard Demo."
+    ],
+    "de": [
+      "Petes Skizzenbuch | The Secrets of Jellytown",
+      "Entdecke das aktuelle illustrierte Tagebuch, den Rucksack, die Karte, Sammlungen und den Kalender."
+    ],
+    "image": "/jellytown/jellytown_social_og.webp"
+  },
+  "/games/jellytown/story": {
+    "en": [
+      "Illustrating the journey | The Secrets of Jellytown",
+      "Discover Pete’s illustrated journey to Marmalwick in the standalone Graveyard Demo introduction."
+    ],
+    "de": [
+      "Die Reise in Bildern | The Secrets of Jellytown",
+      "Begleite Pete in der Käferkutsche nach Marmalwick. Vier Illustrationen aus der Einleitung zur eigenständigen Friedhofs-Demo."
+    ],
+    "image": "/jellytown/jellytown_social_og.webp"
+  },
+  "/games/jellytown/weather": {
+    "en": [
+      "Weather and light | The Secrets of Jellytown",
+      "See how fog, rain, moonlight and lanterns change the path to the keeper’s cottage."
+    ],
+    "de": [
+      "Wetter und Licht | The Secrets of Jellytown",
+      "Sieh, wie Nebel, Regen, Mondlicht und Laternen den Weg zum Haus des Wärters verändern."
+    ],
+    "image": "/jellytown/jellytown_social_og.webp"
+  },
+  "/games/jellytown/music": {
+    "en": [
+      "Original score | The Secrets of Jellytown",
+      "Discover the original score composed for The Secrets of Jellytown, including Of Wood and Wonder and Where the Quiet Sleeps."
+    ],
+    "de": [
+      "Spielmusik | The Secrets of Jellytown",
+      "Höre Of Wood and Wonder im Teaser und erfahre mehr über die Musik zu Petes Reise."
+    ],
+    "image": "/jellytown/jellytown_social_og.webp"
+  }
+}

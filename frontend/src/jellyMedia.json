@@ -1,0 +1,882 @@
+{
+  "06_Actual_Godot_Screenshot.webp": {
+    "caption": [
+      "The character spread shows Pete's illustration and status bars.",
+      "Die Charakterseite zeigt Petes Illustration und Statusanzeigen."
+    ],
+    "alt": [
+      "The character spread shows Pete's illustration and status bars.",
+      "Die Charakterseite zeigt Petes Illustration und Statusanzeigen."
+    ]
+  },
+  "banner.webp": {
+    "caption": [
+      "Loofable Games studio identity",
+      "Loofable Games – Studioidentität"
+    ],
+    "alt": [
+      "Loofable Games studio branding",
+      "Markenauftritt von Loofable Games"
+    ]
+  },
+  "book.mp4": {
+    "caption": [
+      "Pete's field notes, objectives, backpack, collections, map and calendar.",
+      "Petes Feldnotizen, Aufgaben, Rucksack, Sammlungen, Karte und Kalender."
+    ],
+    "alt": [
+      "Pete opens the sketchbook and browses character information, objectives, inventory, map, collections and calendar.",
+      "Pete öffnet sein Skizzenbuch und blättert durch Figureninformationen, Aufgaben, Inventar, Karte, Sammlungen und Kalender."
+    ]
+  },
+  "book6.webp": {
+    "caption": [
+      "The sketchbook map shows the graveyard and a map legend.",
+      "Die Skizzenbuchkarte zeigt den Friedhof und eine Kartenlegende."
+    ],
+    "alt": [
+      "The sketchbook map shows the graveyard and a map legend.",
+      "Die Skizzenbuchkarte zeigt den Friedhof und eine Kartenlegende."
+    ]
+  },
+  "book_poster.webp": {
+    "caption": [
+      "Pete’s sketchbook",
+      "Petes Skizzenbuch"
+    ],
+    "alt": [
+      "Pete opens the sketchbook and browses character information, objectives, inventory, map, collections and calendar.",
+      "Pete öffnet sein Skizzenbuch und blättert durch Figureninformationen, Aufgaben, Inventar, Karte, Sammlungen und Kalender."
+    ]
+  },
+  "calendar_detail.webp": {
+    "caption": [
+      "The seasonal calendar has the current day circled.",
+      "Im Jahreszeitenkalender ist der aktuelle Tag eingekreist."
+    ],
+    "alt": [
+      "The seasonal calendar has the current day circled.",
+      "Im Jahreszeitenkalender ist der aktuelle Tag eingekreist."
+    ]
+  },
+  "collection.webp": {
+    "caption": [
+      "The Collections spread lists early plants and mushrooms.",
+      "Die Sammelseite zeigt frühe Pflanzen und Pilze."
+    ],
+    "alt": [
+      "The Collections spread lists early plants and mushrooms.",
+      "Die Sammelseite zeigt frühe Pflanzen und Pilze."
+    ]
+  },
+  "controller_cursor_detail.webp": {
+    "caption": [
+      "The brass controller cursor hovers over a hotbar shortcut.",
+      "Der messingfarbene Controller-Cursor schwebt über einem Schnellzugriffsplatz."
+    ],
+    "alt": [
+      "The brass controller cursor hovers over a hotbar shortcut.",
+      "Der messingfarbene Controller-Cursor schwebt über einem Schnellzugriffsplatz."
+    ]
+  },
+  "cottage-interior.webp": {
+    "caption": [
+      "The finished cottage interior in the Graveyard Demo.",
+      "Das fertige Innere des Hauses in der Friedhofs-Demo."
+    ],
+    "alt": [
+      "The finished cottage interior in the Graveyard Demo.",
+      "Das fertige Innere des Hauses in der Friedhofs-Demo."
+    ]
+  },
+  "cottage.mp4": {
+    "caption": [
+      "Rain at the keeper’s cottage",
+      "Regen am Haus des Friedhofswärters"
+    ],
+    "alt": [
+      "Rain falls beside the cottage and warm light shines from its windows.",
+      "Regen fällt am Haus des Friedhofswärters, aus dessen Fenstern warmes Licht leuchtet."
+    ]
+  },
+  "cottage_interior.mp4": {
+    "caption": [
+      "Inside the keeper’s cottage",
+      "Im Haus des Friedhofswärters"
+    ],
+    "alt": [
+      "Pete explores the furnished cottage interior.",
+      "Pete erkundet das eingerichtete Haus des Friedhofswärters."
+    ]
+  },
+  "cottage_interior_poster.webp": {
+    "caption": [
+      "Inside the keeper’s cottage",
+      "Im Haus des Friedhofswärters"
+    ],
+    "alt": [
+      "Pete explores the furnished cottage interior.",
+      "Pete erkundet das eingerichtete Haus des Friedhofswärters."
+    ]
+  },
+  "cottage_poster.webp": {
+    "caption": [
+      "Rain at the keeper’s cottage",
+      "Regen am Haus des Friedhofswärters"
+    ],
+    "alt": [
+      "Rain falls beside the cottage and warm light shines from its windows.",
+      "Regen fällt am Haus des Friedhofswärters, aus dessen Fenstern warmes Licht leuchtet."
+    ]
+  },
+  "cottage_rain_loop.mp4": {
+    "caption": [
+      "Rain outside the cottage",
+      "Regen vor dem Haus"
+    ],
+    "alt": [
+      "Rain and softly glowing cottage windows create a quiet atmosphere.",
+      "Regen und sanft leuchtende Fenster sorgen für eine stille Atmosphäre."
+    ]
+  },
+  "cottage_rain_loop_poster.webp": {
+    "caption": [
+      "Rain outside the cottage",
+      "Regen vor dem Haus"
+    ],
+    "alt": [
+      "Rain and softly glowing cottage windows create a quiet atmosphere.",
+      "Regen und sanft leuchtende Fenster sorgen für eine stille Atmosphäre."
+    ]
+  },
+  "cycle.mp4": {
+    "caption": [
+      "A real in-engine time-lapse from afternoon to night.",
+      "Ein echter Zeitraffer im Spiel vom Nachmittag bis zur Nacht."
+    ],
+    "alt": [
+      "A real gameplay location changes in light from day toward night.",
+      "Das Licht an einem echten Spielort verändert sich vom Tag zur Nacht."
+    ]
+  },
+  "cycle_poster.webp": {
+    "caption": [
+      "Daylight into moonlight",
+      "Vom Tageslicht zum Mondschein"
+    ],
+    "alt": [
+      "A real gameplay location changes in light from day toward night.",
+      "Das Licht an einem echten Spielort verändert sich vom Tag zur Nacht."
+    ]
+  },
+  "dev_cottage_model.webp": {
+    "caption": [
+      "Cottage model — textured exterior (Blender asset study)",
+      "Hüttenmodell – texturierte Außenansicht (Blender-Modellstudie)"
+    ],
+    "alt": [
+      "An isolated textured timber cottage with roof tiles, ivy, porch and warmly lit windows.",
+      "Freigestelltes Fachwerkhaus mit Dachziegeln, Efeu, Veranda und warm beleuchteten Fenstern."
+    ]
+  },
+  "dev_cottage_porch.webp": {
+    "caption": [
+      "Porch timber and lantern details (Blender asset study)",
+      "Details von Holzveranda und Laternen (Blender-Modellstudie)"
+    ],
+    "alt": [
+      "Close-up of the timber porch, carved roof trim and two amber lanterns.",
+      "Nahaufnahme der Holzveranda, der geschnitzten Dachkante und zweier bernsteinfarbener Laternen."
+    ]
+  },
+  "dev_cottage_roof.webp": {
+    "caption": [
+      "Slate roof and timber textures (Blender asset study)",
+      "Schieferdach und Holztexturen (Blender-Modellstudie)"
+    ],
+    "alt": [
+      "Close-up of hand-laid slate roof shingles and dark wood trim.",
+      "Nahaufnahme der Schieferschindeln und dunklen Holzeinfassungen."
+    ]
+  },
+  "evening.webp": {
+    "caption": [
+      "A cemetery path under a dusky sky as lanterns light the way.",
+      "Ein Friedhofsweg unter dem Abendhimmel, beleuchtet von Laternen."
+    ],
+    "alt": [
+      "A cemetery path under a dusky sky as lanterns light the way.",
+      "Ein Friedhofsweg unter dem Abendhimmel, beleuchtet von Laternen."
+    ]
+  },
+  "flower.webp": {
+    "caption": [
+      "Pete finds flowers and a mushroom beside the path.",
+      "Pete findet Blumen und einen Pilz am Wegesrand."
+    ],
+    "alt": [
+      "Pete finds flowers and a mushroom beside the path.",
+      "Pete findet Blumen und einen Pilz am Wegesrand."
+    ]
+  },
+  "fog_gameplay.mp4": {
+    "caption": [
+      "Following lanterns through the fog",
+      "Im Nebel den Laternen folgen"
+    ],
+    "alt": [
+      "Pete moves through drifting ground fog along the lamplit path.",
+      "Pete folgt dem von Laternen beleuchteten Weg durch den Bodennebel."
+    ]
+  },
+  "fog_gameplay6.webp": {
+    "caption": [
+      "Pete walks through mist on the stone path.",
+      "Pete läuft durch Nebel auf dem Steinweg."
+    ],
+    "alt": [
+      "Pete walks through mist on the stone path.",
+      "Pete läuft durch Nebel auf dem Steinweg."
+    ]
+  },
+  "fog_gameplay_poster.webp": {
+    "caption": [
+      "Following lanterns through the fog",
+      "Im Nebel den Laternen folgen"
+    ],
+    "alt": [
+      "Pete moves through drifting ground fog along the lamplit path.",
+      "Pete folgt dem von Laternen beleuchteten Weg durch den Bodennebel."
+    ]
+  },
+  "full_game_hero.webp": {
+    "caption": [
+      "Illustrated introduction: a wooden beetle carriage travels through Marmalwood.",
+      "Illustrierte Einleitung: Eine hölzerne Käferkutsche fährt durch Marmalwood."
+    ],
+    "alt": [
+      "Illustrated introduction: a wooden beetle carriage travels through Marmalwood.",
+      "Illustrierte Einleitung: Eine hölzerne Käferkutsche fährt durch Marmalwood."
+    ]
+  },
+  "full_game_hero_mobile.webp": {
+    "caption": [
+      "Illustrated woodland journey in a wooden beetle carriage. Full original composition, mobile letterbox.",
+      "Illustrierte Waldreise in einer hölzernen Käferkutsche. Vollständige Originalkomposition, mobiles Format."
+    ],
+    "alt": [
+      "Illustrated woodland journey in a wooden beetle carriage. Full original composition, mobile letterbox.",
+      "Illustrierte Waldreise in einer hölzernen Käferkutsche. Vollständige Originalkomposition, mobiles Format."
+    ]
+  },
+  "gameplay_showcase.mp4": {
+    "caption": [
+      "Explore Marmalwick Cemetery, gather resources, examine memorials, visit the cottage and browse Pete's sketchbook.",
+      "Erkunde Marmalwick Cemetery, sammle Ressourcen, lies Grabinschriften, besuche das Haus und blättere durch Petes Skizzenbuch."
+    ],
+    "alt": [
+      "Current gameplay shows item pickups, a memorial reading, Silas on his rounds, the cottage in the rain, a brief interior visit and six sketchbook pages.",
+      "Echte Spielszenen zeigen das Sammeln von Gegenständen, eine Grabinschrift, Silas auf seinem Rundgang, das Haus im Regen, einen kurzen Blick ins Innere und sechs Skizzenbuchseiten."
+    ]
+  },
+  "gameplay_showcase_poster.webp": {
+    "caption": [
+      "Explore the Graveyard Demo",
+      "Die Friedhofs-Demo erkunden"
+    ],
+    "alt": [
+      "Current gameplay shows item pickups, a memorial reading, Silas on his rounds, the cottage in the rain, a brief interior visit and six sketchbook pages.",
+      "Echte Spielszenen zeigen das Sammeln von Gegenständen, eine Grabinschrift, Silas auf seinem Rundgang, das Haus im Regen, einen kurzen Blick ins Innere und sechs Skizzenbuchseiten."
+    ]
+  },
+  "games_project_card.webp": {
+    "caption": [
+      "A warm lantern-lit cottage in the Graveyard Demo.",
+      "Ein warm beleuchtetes Haus in der Friedhofs-Demo."
+    ],
+    "alt": [
+      "A warm lantern-lit cottage in the Graveyard Demo.",
+      "Ein warm beleuchtetes Haus in der Friedhofs-Demo."
+    ]
+  },
+  "gravestone-detail.webp": {
+    "caption": [
+      "Pete reads an ordinary memorial inscription.",
+      "Pete liest eine gewöhnliche Grabinschrift."
+    ],
+    "alt": [
+      "Pete reads an ordinary memorial inscription.",
+      "Pete liest eine gewöhnliche Grabinschrift."
+    ]
+  },
+  "gravestone.mp4": {
+    "caption": [
+      "Reading weathered inscriptions",
+      "Verwitterte Inschriften lesen"
+    ],
+    "alt": [
+      "Pete approaches and examines an ordinary gravestone in Marmalwick Cemetery.",
+      "Pete nähert sich einem gewöhnlichen Grabstein auf dem Friedhof von Marmalwick und untersucht ihn."
+    ]
+  },
+  "gravestone_poster.webp": {
+    "caption": [
+      "Reading weathered inscriptions",
+      "Verwitterte Inschriften lesen"
+    ],
+    "alt": [
+      "Pete approaches and examines an ordinary gravestone in Marmalwick Cemetery.",
+      "Pete nähert sich einem gewöhnlichen Grabstein auf dem Friedhof von Marmalwick und untersucht ihn."
+    ]
+  },
+  "graveyard_demo_hero.webp": {
+    "caption": [
+      "Pete stands on a misty cemetery path by lantern light.",
+      "Pete steht im Laternenlicht auf einem nebligen Friedhofsweg."
+    ],
+    "alt": [
+      "Pete stands on a misty cemetery path by lantern light.",
+      "Pete steht im Laternenlicht auf einem nebligen Friedhofsweg."
+    ]
+  },
+  "graveyard_demo_hero_mobile.webp": {
+    "caption": [
+      "Pete stands on a misty cemetery path.",
+      "Pete steht auf einem nebligen Friedhofsweg."
+    ],
+    "alt": [
+      "Pete stands on a misty cemetery path.",
+      "Pete steht auf einem nebligen Friedhofsweg."
+    ]
+  },
+  "inventory.mp4": {
+    "caption": [
+      "The current backpack, equipment and shortcut slots.",
+      "Der aktuelle Rucksack, Ausrüstung und Schnellzugriffe."
+    ],
+    "alt": [
+      "Pete examines gathered items, equipment and shortcut slots.",
+      "Pete sieht sich gesammelte Gegenstände, Ausrüstung und Schnellzugriffe an."
+    ]
+  },
+  "inventory_poster.webp": {
+    "caption": [
+      "Inventory and quick access",
+      "Inventar und Schnellzugriff"
+    ],
+    "alt": [
+      "Pete examines gathered items, equipment and shortcut slots.",
+      "Pete sieht sich gesammelte Gegenstände, Ausrüstung und Schnellzugriffe an."
+    ]
+  },
+  "jellytown_logo.webp": {
+    "caption": [
+      "The Secrets of Jellytown wooden logo.",
+      "Holzlogo von The Secrets of Jellytown."
+    ],
+    "alt": [
+      "The Secrets of Jellytown wooden logo.",
+      "Holzlogo von The Secrets of Jellytown."
+    ]
+  },
+  "jellytown_logo_master.png": {
+    "caption": [
+      "The Secrets of Jellytown wooden logo.",
+      "Holzlogo von The Secrets of Jellytown."
+    ],
+    "alt": [
+      "The Secrets of Jellytown wooden logo.",
+      "Holzlogo von The Secrets of Jellytown."
+    ]
+  },
+  "jellytown_social_og.webp": {
+    "caption": [
+      "The Secrets of Jellytown title over a misty cemetery evening.",
+      "Das Logo von The Secrets of Jellytown über einem nebligen Friedhof am Abend."
+    ],
+    "alt": [
+      "The Secrets of Jellytown title over a misty cemetery evening.",
+      "Das Logo von The Secrets of Jellytown über einem nebligen Friedhof am Abend."
+    ]
+  },
+  "light.webp": {
+    "caption": [
+      "A small magical light accompanies Pete.",
+      "Ein kleines magisches Licht begleitet Pete."
+    ],
+    "alt": [
+      "A small magical light accompanies Pete.",
+      "Ein kleines magisches Licht begleitet Pete."
+    ]
+  },
+  "magical_light.mp4": {
+    "caption": [
+      "Magical light in the darkness",
+      "Magisches Licht in der Dunkelheit"
+    ],
+    "alt": [
+      "A magical light illuminates Pete’s surroundings.",
+      "Ein magisches Licht erhellt Petes Umgebung."
+    ]
+  },
+  "magical_light_poster.webp": {
+    "caption": [
+      "Magical light in the darkness",
+      "Magisches Licht in der Dunkelheit"
+    ],
+    "alt": [
+      "A magical light illuminates Pete’s surroundings.",
+      "Ein magisches Licht erhellt Petes Umgebung."
+    ]
+  },
+  "map_collections.mp4": {
+    "caption": [
+      "Pete browses his illustrated finds and cemetery map.",
+      "Pete blättert durch seine illustrierten Funde und die Friedhofskarte."
+    ],
+    "alt": [
+      "Pete checks the cemetery map and browses discoveries in his sketchbook.",
+      "Pete sieht auf die Friedhofskarte und blättert durch seine Funde im Skizzenbuch."
+    ]
+  },
+  "map_collections_poster.webp": {
+    "caption": [
+      "Maps and collections",
+      "Karte und Sammlungen"
+    ],
+    "alt": [
+      "Pete checks the cemetery map and browses discoveries in his sketchbook.",
+      "Pete sieht auf die Friedhofskarte und blättert durch seine Funde im Skizzenbuch."
+    ]
+  },
+  "memorial_gameplay.webp": {
+    "caption": [
+      "Examining a memorial with the current game interface.",
+      "Eine Grabinschrift untersuchen mit der aktuellen Benutzeroberfläche."
+    ],
+    "alt": [
+      "Examining a memorial with the current game interface.",
+      "Eine Grabinschrift untersuchen mit der aktuellen Benutzeroberfläche."
+    ]
+  },
+  "moon.webp": {
+    "caption": [
+      "The moon above the quiet cemetery, with silhouettes and lanterns below.",
+      "Der Mond über dem stillen Friedhof mit Silhouetten und Laternen."
+    ],
+    "alt": [
+      "The moon above the quiet cemetery, with silhouettes and lanterns below.",
+      "Der Mond über dem stillen Friedhof mit Silhouetten und Laternen."
+    ]
+  },
+  "moonlight.mp4": {
+    "caption": [
+      "Silver moonlight over the quiet cemetery.",
+      "Silbernes Mondlicht über dem stillen Friedhof."
+    ],
+    "alt": [
+      "A large silver-blue moon hangs above the nighttime cemetery with softly glowing lanterns.",
+      "Ein großer silberblauer Mond steht über dem nächtlichen Friedhof mit sanft leuchtenden Laternen."
+    ]
+  },
+  "moonlight_poster.webp": {
+    "caption": [
+      "Moonlit Marmalwick Cemetery",
+      "Marmalwick Cemetery im Mondlicht"
+    ],
+    "alt": [
+      "A large silver-blue moon hangs above the nighttime cemetery with softly glowing lanterns.",
+      "Ein großer silberblauer Mond steht über dem nächtlichen Friedhof mit sanft leuchtenden Laternen."
+    ]
+  },
+  "neutral.webp": {
+    "caption": [
+      "Silas in his neutral illustrated dialogue portrait.",
+      "Silas in seinem neutralen illustrierten Dialogporträt."
+    ],
+    "alt": [
+      "Silas in his neutral illustrated dialogue portrait.",
+      "Silas in seinem neutralen illustrierten Dialogporträt."
+    ]
+  },
+  "night_ghost.mp4": {
+    "caption": [
+      "A quiet supernatural moment in the cemetery.",
+      "Ein stiller übernatürlicher Augenblick auf dem Friedhof."
+    ],
+    "alt": [
+      "A translucent spirit is briefly visible in the moonlit cemetery.",
+      "Ein durchscheinender Geist ist kurz auf dem Friedhof im Mondlicht zu sehen."
+    ]
+  },
+  "night_ghost_poster.webp": {
+    "caption": [
+      "A fleeting spirit",
+      "Ein flüchtiger Geist"
+    ],
+    "alt": [
+      "A translucent spirit is briefly visible in the moonlit cemetery.",
+      "Ein durchscheinender Geist ist kurz auf dem Friedhof im Mondlicht zu sehen."
+    ]
+  },
+  "pack.webp": {
+    "caption": [
+      "The backpack shows equipment, gathered items and ten shortcut slots.",
+      "Der Rucksack zeigt Ausrüstung, gesammelte Gegenstände und zehn Schnellzugriffsplätze."
+    ],
+    "alt": [
+      "The backpack shows equipment, gathered items and ten shortcut slots.",
+      "Der Rucksack zeigt Ausrüstung, gesammelte Gegenstände und zehn Schnellzugriffsplätze."
+    ]
+  },
+  "pete.mp4": {
+    "caption": [
+      "Pete exploring the cemetery",
+      "Pete erkundet den Friedhof"
+    ],
+    "alt": [
+      "Pete moves along cemetery paths among trees, lanterns and old gravestones.",
+      "Pete folgt den Friedhofswegen zwischen Bäumen, Laternen und alten Grabsteinen."
+    ]
+  },
+  "pete.webp": {
+    "caption": [
+      "Pete explores a cemetery path; the current HUD is visible.",
+      "Pete erkundet einen Friedhofsweg; die aktuelle Benutzeroberfläche ist sichtbar."
+    ],
+    "alt": [
+      "Pete explores a cemetery path; the current HUD is visible.",
+      "Pete erkundet einen Friedhofsweg; die aktuelle Benutzeroberfläche ist sichtbar."
+    ]
+  },
+  "pete3.webp": {
+    "caption": [
+      "Pete walking along a winding cemetery path.",
+      "Pete läuft über einen gewundenen Friedhofsweg."
+    ],
+    "alt": [
+      "Pete walking along a winding cemetery path.",
+      "Pete läuft über einen gewundenen Friedhofsweg."
+    ]
+  },
+  "pete5.webp": {
+    "caption": [
+      "Pete approaches a fork in the cemetery path.",
+      "Pete nähert sich einer Weggabelung auf dem Friedhof."
+    ],
+    "alt": [
+      "Pete approaches a fork in the cemetery path.",
+      "Pete nähert sich einer Weggabelung auf dem Friedhof."
+    ]
+  },
+  "pete_art.webp": {
+    "caption": [
+      "Pete, illustrated wooden puppet protagonist.",
+      "Pete, illustrierter Held aus Holz."
+    ],
+    "alt": [
+      "Pete, illustrated wooden puppet protagonist.",
+      "Pete, illustrierter Held aus Holz."
+    ]
+  },
+  "pete_poster.webp": {
+    "caption": [
+      "Pete exploring the cemetery",
+      "Pete erkundet den Friedhof"
+    ],
+    "alt": [
+      "Pete moves along cemetery paths among trees, lanterns and old gravestones.",
+      "Pete folgt den Friedhofswegen zwischen Bäumen, Laternen und alten Grabsteinen."
+    ]
+  },
+  "pickup.mp4": {
+    "caption": [
+      "Gathering along the path",
+      "Sammeln am Wegesrand"
+    ],
+    "alt": [
+      "Pete gathers flowers and mushrooms through genuine interactions; item notifications appear.",
+      "Pete sammelt Pflanzen und Pilze durch echte Interaktionen; dabei erscheinen Gegenstandsmeldungen."
+    ]
+  },
+  "pickup2.webp": {
+    "caption": [
+      "Pete gathers resources with the current item notifications and hotbar.",
+      "Pete sammelt Ressourcen mit den aktuellen Gegenstandsmeldungen und der Schnellleiste."
+    ],
+    "alt": [
+      "Pete gathers resources with the current item notifications and hotbar.",
+      "Pete sammelt Ressourcen mit den aktuellen Gegenstandsmeldungen und der Schnellleiste."
+    ]
+  },
+  "pickup_poster.webp": {
+    "caption": [
+      "Gathering along the path",
+      "Sammeln am Wegesrand"
+    ],
+    "alt": [
+      "Pete gathers flowers and mushrooms through genuine interactions; item notifications appear.",
+      "Pete sammelt Pflanzen und Pilze durch echte Interaktionen; dabei erscheinen Gegenstandsmeldungen."
+    ]
+  },
+  "play040.webp": {
+    "caption": [
+      "Gathering resources with the current game interface.",
+      "Ressourcen sammeln mit der aktuellen Benutzeroberfläche."
+    ],
+    "alt": [
+      "Gathering resources with the current game interface.",
+      "Ressourcen sammeln mit der aktuellen Benutzeroberfläche."
+    ]
+  },
+  "play066.webp": {
+    "caption": [
+      "Exploring the cemetery with the current ten-slot hotbar and HUD.",
+      "Den Friedhof mit der aktuellen Zehn-Feld-Schnellleiste und Benutzeroberfläche erkunden."
+    ],
+    "alt": [
+      "Exploring the cemetery with the current ten-slot hotbar and HUD.",
+      "Den Friedhof mit der aktuellen Zehn-Feld-Schnellleiste und Benutzeroberfläche erkunden."
+    ]
+  },
+  "play262.webp": {
+    "caption": [
+      "Inside Silas's cottage in the Graveyard Demo.",
+      "Im Inneren von Silas' Haus in der Friedhofs-Demo."
+    ],
+    "alt": [
+      "Inside Silas's cottage in the Graveyard Demo.",
+      "Im Inneren von Silas' Haus in der Friedhofs-Demo."
+    ]
+  },
+  "quest_objectives.webp": {
+    "caption": [
+      "The sketchbook journal shows Pete's early quest and discoveries.",
+      "Im Skizzenbuch stehen Petes frühe Aufgabe und Entdeckungen."
+    ],
+    "alt": [
+      "The sketchbook journal shows Pete's early quest and discoveries.",
+      "Im Skizzenbuch stehen Petes frühe Aufgabe und Entdeckungen."
+    ]
+  },
+  "rain.webp": {
+    "caption": [
+      "Rain and lantern glow around the cemetery cottage.",
+      "Regen und Laternenschein rund um das Friedhofshaus."
+    ],
+    "alt": [
+      "Rain and lantern glow around the cemetery cottage.",
+      "Regen und Laternenschein rund um das Friedhofshaus."
+    ]
+  },
+  "silas.mp4": {
+    "caption": [
+      "Silas on his rounds",
+      "Silas auf seinem Rundgang"
+    ],
+    "alt": [
+      "Silas walks his regular route through the cemetery.",
+      "Silas geht seinen gewohnten Weg über den Friedhof."
+    ]
+  },
+  "silas.webp": {
+    "caption": [
+      "Silas on his rounds at the cemetery.",
+      "Silas auf seinem Rundgang über den Friedhof."
+    ],
+    "alt": [
+      "Silas on his rounds at the cemetery.",
+      "Silas auf seinem Rundgang über den Friedhof."
+    ]
+  },
+  "silas3.webp": {
+    "caption": [
+      "Silas tends the cemetery on his walking route.",
+      "Silas ist auf seinem Rundgang durch den Friedhof unterwegs."
+    ],
+    "alt": [
+      "Silas tends the cemetery on his walking route.",
+      "Silas ist auf seinem Rundgang durch den Friedhof unterwegs."
+    ]
+  },
+  "silas_art.webp": {
+    "caption": [
+      "Silas, the graveyard keeper, in his illustrated portrait.",
+      "Silas, der Friedhofswärter, in seinem illustrierten Porträt."
+    ],
+    "alt": [
+      "Silas, the graveyard keeper, in his illustrated portrait.",
+      "Silas, der Friedhofswärter, in seinem illustrierten Porträt."
+    ]
+  },
+  "silas_digging.mp4": {
+    "caption": [
+      "Silas tending the graves",
+      "Silas bei der Grabpflege"
+    ],
+    "alt": [
+      "Silas tends the cemetery as part of his daily routine.",
+      "Silas pflegt die Gräber bei seinem täglichen Rundgang."
+    ]
+  },
+  "silas_digging.webp": {
+    "caption": [
+      "Silas works inside a grave.",
+      "Silas arbeitet in einem Grab."
+    ],
+    "alt": [
+      "Silas works inside a grave.",
+      "Silas arbeitet in einem Grab."
+    ]
+  },
+  "silas_digging_poster.webp": {
+    "caption": [
+      "Silas tending the graves",
+      "Silas bei der Grabpflege"
+    ],
+    "alt": [
+      "Silas tends the cemetery as part of his daily routine.",
+      "Silas pflegt die Gräber bei seinem täglichen Rundgang."
+    ]
+  },
+  "silas_poster.webp": {
+    "caption": [
+      "Silas on his rounds",
+      "Silas auf seinem Rundgang"
+    ],
+    "alt": [
+      "Silas walks his regular route through the cemetery.",
+      "Silas geht seinen gewohnten Weg über den Friedhof."
+    ]
+  },
+  "story06.webp": {
+    "caption": [
+      "Illustrated introductory story panel.",
+      "Illustrierte Einleitungsseite."
+    ],
+    "alt": [
+      "Illustrated introductory story panel.",
+      "Illustrierte Einleitungsseite."
+    ]
+  },
+  "story07.webp": {
+    "caption": [
+      "Illustrated introduction: Pete meets the wayfarer at the carriage.",
+      "Illustrierte Einleitung: Pete trifft die Reisende an der Kutsche."
+    ],
+    "alt": [
+      "Illustrated introduction: Pete meets the wayfarer at the carriage.",
+      "Illustrierte Einleitung: Pete trifft die Reisende an der Kutsche."
+    ]
+  },
+  "story08.webp": {
+    "caption": [
+      "Illustrated introduction: the wooden beetle carriage travels through Marmalwood.",
+      "Illustrierte Einleitung: Die hölzerne Käferkutsche fährt durch Marmalwood."
+    ],
+    "alt": [
+      "Illustrated introduction: the wooden beetle carriage travels through Marmalwood.",
+      "Illustrierte Einleitung: Die hölzerne Käferkutsche fährt durch Marmalwood."
+    ]
+  },
+  "story09.webp": {
+    "caption": [
+      "Illustrated introduction: Pete arrives in the woodland settlement.",
+      "Illustrierte Einleitung: Pete erreicht die Waldsiedlung."
+    ],
+    "alt": [
+      "Illustrated introduction: Pete arrives in the woodland settlement.",
+      "Illustrierte Einleitung: Pete erreicht die Waldsiedlung."
+    ]
+  },
+  "studio.mp4": {
+    "caption": [
+      "Loofable Games studio identity",
+      "Loofable Games – Studioidentität"
+    ],
+    "alt": [
+      "Loofable Games studio branding",
+      "Markenauftritt von Loofable Games"
+    ]
+  },
+  "studio.webp": {
+    "caption": [
+      "Loofable Games studio identity",
+      "Loofable Games – Studioidentität"
+    ],
+    "alt": [
+      "Loofable Games studio branding",
+      "Markenauftritt von Loofable Games"
+    ]
+  },
+  "sunset.webp": {
+    "caption": [
+      "The cemetery as the light begins to fade.",
+      "Der Friedhof in der beginnenden Abenddämmerung."
+    ],
+    "alt": [
+      "The cemetery as the light begins to fade.",
+      "Der Friedhof in der beginnenden Abenddämmerung."
+    ]
+  },
+  "thinking.webp": {
+    "caption": [
+      "Silas in his thoughtful illustrated dialogue portrait.",
+      "Silas in seinem nachdenklichen illustrierten Dialogporträt."
+    ],
+    "alt": [
+      "Silas in his thoughtful illustrated dialogue portrait.",
+      "Silas in seinem nachdenklichen illustrierten Dialogporträt."
+    ]
+  },
+  "trailer.mp4": {
+    "caption": [
+      "A glimpse into the atmosphere, characters and genuine gameplay of the free Graveyard Demo.",
+      "Ein Einblick in die Atmosphäre, Figuren und echten Spielszenen der kostenlosen Friedhofs-Demo."
+    ],
+    "alt": [
+      "Pete explores the cemetery, gathers resources, sees Silas, visits the cottage grounds, and opens his sketchbook; spirits, magical light and a dusk-to-night sequence appear before the animated title.",
+      "Pete erkundet den Friedhof, sammelt Ressourcen, begegnet Silas, besucht das Haus von außen und öffnet sein Skizzenbuch. Geister, magisches Licht und ein Übergang von Abend zu Nacht erscheinen vor dem animierten Titel."
+    ]
+  },
+  "trailer_clean.mp4": {
+    "caption": [
+      "Graveyard Demo — teaser",
+      "Friedhofs-Demo – Teaser"
+    ],
+    "alt": [
+      "Pete explores the cemetery, gathers resources, sees Silas, visits the cottage grounds, and opens his sketchbook; spirits, magical light and a dusk-to-night sequence appear before the animated title.",
+      "Pete erkundet den Friedhof, sammelt Ressourcen, begegnet Silas, besucht das Haus von außen und öffnet sein Skizzenbuch. Geister, magisches Licht und ein Übergang von Abend zu Nacht erscheinen vor dem animierten Titel."
+    ]
+  },
+  "trailer_clean_poster.webp": {
+    "caption": [
+      "Graveyard Demo — teaser",
+      "Friedhofs-Demo – Teaser"
+    ],
+    "alt": [
+      "Pete explores the cemetery, gathers resources, sees Silas, visits the cottage grounds, and opens his sketchbook; spirits, magical light and a dusk-to-night sequence appear before the animated title.",
+      "Pete erkundet den Friedhof, sammelt Ressourcen, begegnet Silas, besucht das Haus von außen und öffnet sein Skizzenbuch. Geister, magisches Licht und ein Übergang von Abend zu Nacht erscheinen vor dem animierten Titel."
+    ]
+  },
+  "trailer_poster.webp": {
+    "caption": [
+      "Official teaser — Graveyard Demo",
+      "Offizieller Teaser – Friedhofs-Demo"
+    ],
+    "alt": [
+      "Pete explores the cemetery, gathers resources, sees Silas, visits the cottage grounds, and opens his sketchbook; spirits, magical light and a dusk-to-night sequence appear before the animated title.",
+      "Pete erkundet den Friedhof, sammelt Ressourcen, begegnet Silas, besucht das Haus von außen und öffnet sein Skizzenbuch. Geister, magisches Licht und ein Übergang von Abend zu Nacht erscheinen vor dem animierten Titel."
+    ]
+  },
+  "cottage-interior-entry.webp": {
+    "caption": [
+      "Inside Silas’s cottage · Gameplay still",
+      "Im Haus von Silas · Spielaufnahme"
+    ],
+    "alt": [
+      "Pete next to the kitchen cabinet and staircase in Silas’s cottage.",
+      "Pete neben dem Küchenschrank und der Treppe in Silas’ Haus."
+    ]
+  }
+}

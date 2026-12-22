@@ -500,3 +500,8 @@ body.lf-international-body { overflow-x: clip !important; }
 
 /* Hero slogan accents — use the existing division palette. */
 .lf-studio h1 .lf-hero-accent { color: var(--lf-accent); font: inherit; letter-spacing: inherit; }
+
+/* Keep the .de link and its external-link arrow aligned in the global footer. */
+.lf-studio .lf-footer > a {width:auto;max-width:100%;text-align:center}
+.lf-studio .lf-footer .lf-german-business-link {display:inline-flex;align-items:center;justify-content:center;gap:5px;width:auto;white-space:nowrap}
+.lf-studio .lf-footer .lf-german-business-link svg {flex:none;display:block}
