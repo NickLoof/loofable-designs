@@ -30,6 +30,7 @@ export const galleries={
   gameplay:['pickup2','collection','book6','pack','quest_objectives','calendar_detail','controller_cursor_detail']
 }
 export function media(file:string){
+  if(file==='studio.mp4') return '/jellytown/studio.mp4?v=celesta-d2r2'
   const revision = ['trailer.mp4','trailer_clean.mp4','gameplay_showcase.mp4'].includes(file) ? '171' : '17'
   return '/jellytown/'+file+'?v='+revision
 }
