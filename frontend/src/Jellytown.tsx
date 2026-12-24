@@ -20,7 +20,7 @@ function film(file:string,poster:string,label:string,description=label){
 function footer(de=false){
  return <footer><a href="https://loofablegames.itch.io/">Loofable Games ↗ itch.io</a>
  {!de && <Link to="/support">Support our development →</Link>}
- <a href="mailto:support@loofable-designs.com">Support</a>
+ <a href="https://www.youtube.com/@LoofableGames">YouTube ↗</a><a href="https://www.instagram.com/loofablegames/">Instagram ↗</a><a href="mailto:support@loofable-designs.com">Support</a>
  {de && <a href={localSite() ? location.pathname+'?site=international' : 'https://loofable-designs.com'+location.pathname}>English</a>}</footer>
 }
 export function Games({de}:Props){
@@ -124,14 +124,14 @@ export function Jellytown({de}:Props){
        {para('Start a new life in Marmalwick, explore an enchanted woodland and build a jelly business of your own.','Beginne ein neues Leben in Marmalwick, erkunde einen verzauberten Wald und baue deinen eigenen Geleeladen auf.')}
        <div className="row">{link('overview',t('Explore the game','Das Spiel entdecken'))}{link('graveyard',t('Graveyard Demo','Friedhofs-Demo'))}</div>
      </>:<>
-       <small>Windows · {status}</small>
+       <small>Windows · {status} · {t("Free demo","Kostenlose Demo")}</small>
        <h1>{title}</h1>
        <p className="hero-tagline">{t('Some secrets are buried deeper than others.','Manche Geheimnisse liegen tiefer als andere.')}</p>
        {para('Explore Marmalwick Cemetery, meet Silas Briar and uncover its mysteries. A standalone demo, not the opening chapter of the full game.','Erkunde den Friedhof von Marmalwick, triff Silas Briar und entdecke seine Geheimnisse. Eine eigenständige Demo, nicht das erste Kapitel des Hauptspiels.')}
-       <div className="row">{available?<a className="gold" href={available.href}>{t('Download for Windows','Windows-Download')}</a>:<a className="gold" href="#demo-teaser">{t('Watch the teaser','Teaser ansehen')} →</a>}<a className="gold" href="https://loofablegames.itch.io/">{t('Follow on itch.io','Auf itch.io folgen')} ↗</a></div>
+       <div className="row">{available?<a className="gold" href={available.href}>{t('Download for Windows','Windows-Download')}</a>:<a className="gold" href="#demo-teaser">{t('Watch the teaser','Teaser ansehen')} →</a>}<a className="gold" href="#browser-demo">{t("Browser edition – Coming soon","Browser-Version – Demnächst")} →</a></div>
      </>}
    </div>
-   <span className="hero-credit">{page==='home'?t('Artwork from the illustrated introduction','Illustration aus dem Intro'):t('Actual Graveyard Demo footage · V2.16.12','Echte Spielaufnahme · V2.16.12')}</span>
+   <span className="hero-credit">{page==='home'?t('Artwork from the illustrated introduction','Illustration aus dem Intro'):t('Graveyard Demo · Promotional image','Friedhofs-Demo · Werbebild')}</span>
  </section>}
  <div className="wrap">
  <nav className="subnav" aria-label="Jellytown">{sections.map(([key,label])=><Link key={key} to={url(key)} aria-current={page===key?'page':parents[page]===key?'location':undefined}>{label}</Link>)}</nav>
@@ -164,14 +164,15 @@ export function Jellytown({de}:Props){
  {para('Visit the old graveyard and meet its keeper.','Besuche den alten Friedhof und lerne seinen Wärter kennen.')}{link(id,t('Visit demo page','Zur Demoseite'))}</div></article>)}
  {link('overview')}</>}
  {page==='graveyard'&&<>
- <div className="release"><small>Windows · {status}</small>
+ <div className="release"><small>Windows · {status} · {t("Free demo","Kostenlose Demo")}</small>
  {available?<div className="row"><a className="gold" href={available.href}>{t('Download for Windows','Windows-Download')} · {available.version} · {available.size}</a></div>:para('The Windows demo is in testing. We’ll post the download, release version and file size here once it’s approved.','Die Windows-Demo wird getestet. Nach der Freigabe findest du hier den Download, die Versionsnummer und die Dateigröße.')}
+ <p>{t("Recommended experience · Original full-quality graphics · English and German","Empfohlenes Spielerlebnis · Ursprüngliche Grafikqualität · Deutsch und Englisch")}</p>
  <a href="https://loofablegames.itch.io/">{t('Follow Loofable Games on itch.io','Folge Loofable Games auf itch.io')} ↗</a></div>
- <h2 id="demo-teaser">{t('Official teaser','Offizieller Teaser')}</h2>
- {film(demo.film,demo.poster,t('Official Graveyard Demo teaser · 44.3 seconds','Offizieller Teaser zur Friedhofs-Demo · 44,3 Sekunden'))}
+ <section id="browser-demo"><h2>{t("Browser Edition – Coming soon","Browser-Version – Demnächst verfügbar")}</h2><p>{t("The browser edition is currently undergoing performance optimization. For the recommended experience, download the Windows edition, which retains the original full-quality visuals, lighting and atmospheric effects.","Die Browser-Version wird derzeit für eine bessere Leistung optimiert. Für das beste Spielerlebnis empfehlen wir die Windows-Version mit der ursprünglichen Grafikqualität, Beleuchtung und atmosphärischen Effekten.")}</p></section><h2 id="demo-teaser">{t('Official teaser','Offizieller Teaser')}</h2>
+ {film(demo.film,demo.poster,t('Official Graveyard Demo launch trailer','Offizieller Trailer zur Friedhofs-Demo'))}
  <h2>{t('Explore the graveyard','Erkunde den Friedhof')}</h2>
  {para('Gather wildflowers and mushrooms beside the path. Read the weathered inscriptions, check your map and visit the keeper’s cottage. Between conversations, use your sketchbook to connect clues and keep track of the things you’ve found.','Sammle Wildblumen und Pilze am Wegesrand. Lies verwitterte Inschriften, schau auf die Karte und besuche das Haus des Wärters. Halte zwischen den Gesprächen Hinweise und Fundstücke im Skizzenbuch fest.')}
- {link('gameplay')}<small className="media-note">{t('Gameplay screenshots · English preview build','Spielaufnahmen · Englische Vorschauversion')}</small><Gallery de={de} group={page}/>
+ {link('gameplay')}<small className="media-note">{t('Gameplay and staged promotional screenshots','Spielaufnahmen und inszenierte Werbebilder')}</small><Gallery de={de} group={page}/>
  <h2>{t('Two paths cross','Zwei Wege kreuzen sich')}</h2>
  {para("Pete and Silas are the featured characters of the Graveyard Demo. Get to know them through their character pages, dialogue portraits and development footage.","Pete und Silas stehen in der Friedhofs-Demo im Mittelpunkt. Lerne sie durch ihre Figurenseiten, Dialogporträts und Entwicklungsaufnahmen kennen.")}
  {cards('pete','silas')}
@@ -185,8 +186,8 @@ export function Jellytown({de}:Props){
  <a className="ink" href="mailto:support@loofable-designs.com?subject=Jellytown%20Graveyard%20Demo">{t('Send player feedback','Feedback senden')} ↗</a>
  <details><summary>{t('Credits and licences','Mitwirkende und Lizenzen')}</summary>
  {available?<a href={available.creditsHref}>{t('Complete credits and licences','Alle Mitwirkenden und Lizenzen')}</a>:para('Full credits and licence notices will be published after review.','Die vollständigen Angaben zu Mitwirkenden und Lizenzen folgen nach der Prüfung.')}</details></>}
- {page==='trailer'&&<>{film(demo.film,demo.poster,t('Official Graveyard Demo teaser · 44.3 seconds','Offizieller Teaser zur Friedhofs-Demo · 44,3 Sekunden'),t('Pete explores the cemetery, gathers resources, examines a memorial, meets Silas and opens his sketchbook.','Pete erkundet den Friedhof, sammelt Ressourcen, liest eine Grabinschrift, begegnet Silas und öffnet sein Skizzenbuch.'))}
- {para("Watch the official 44.3-second teaser for the standalone Graveyard Demo, featuring genuine gameplay, atmospheric environments and original music from the game.","Sieh dir den offiziellen 44,3-sekündigen Teaser zur eigenständigen Friedhofs-Demo mit echten Spielszenen, stimmungsvollen Umgebungen und eigener Musik an.")}{link('gameplay')}</>}
+ {page==='trailer'&&<>{film(demo.film,demo.poster,t('Official Graveyard Demo launch trailer','Offizieller Trailer zur Friedhofs-Demo'),t('Pete explores the cemetery, gathers resources, examines a memorial, meets Silas and opens his sketchbook.','Pete erkundet den Friedhof, sammelt Ressourcen, liest eine Grabinschrift, begegnet Silas und öffnet sein Skizzenbuch.'))}
+ {para("Watch the official launch trailer for the standalone Graveyard Demo, featuring genuine gameplay, atmospheric environments and original music from the game.","Sieh dir den offiziellen Trailer zur eigenständigen Friedhofs-Demo mit echten Spielszenen, stimmungsvollen Umgebungen und eigener Musik an.")}{link('gameplay')}</>}
  {page==='gameplay'&&<>
  <nav className="media-nav" aria-label={t('Media categories','Medienkategorien')}>{link('trailer',t('Trailer','Trailer'))}<a href="#gameplay-clips">{t('Gameplay','Spielszenen')}</a><a href="#gameplay-images">{t('Screenshots','Screenshots')}</a>{link('story',t('Illustrations','Illustrationen'))}{link('music',t('Original soundtrack','Soundtrack'))}</nav>
  <small id="gameplay-clips">{t('Original gameplay from the Graveyard Demo','Originale Spielszenen aus der Friedhofs-Demo')}</small>

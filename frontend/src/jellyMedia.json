@@ -878,5 +878,115 @@
       "Pete next to the kitchen cabinet and staircase in Silas’s cottage.",
       "Pete neben dem Küchenschrank und der Treppe in Silas’ Haus."
     ]
+  },
+  "gallery/01_cottage_rain.webp": {
+    "caption": [
+      "Cottage in the rain",
+      "Die Hütte im Regen"
+    ],
+    "alt": [
+      "Pete stands by the warmly lit keeper’s cottage as rain falls.",
+      "Pete steht im Regen vor der warm beleuchteten Hütte des Friedhofswärters."
+    ]
+  },
+  "gallery/02_exploring_and_jumping.webp": {
+    "caption": [
+      "Explore the graveyard",
+      "Erkunde den Friedhof"
+    ],
+    "alt": [
+      "Pete jumps along a clear cemetery path.",
+      "Pete springt über einen freien Friedhofsweg."
+    ]
+  },
+  "gallery/03_meet_silas.webp": {
+    "caption": [
+      "Meet Silas Briar",
+      "Lerne Silas Briar kennen"
+    ],
+    "alt": [
+      "Pete and Silas meet by the cemetery gate.",
+      "Pete begegnet Silas am Friedhofstor."
+    ]
+  },
+  "gallery/04_cottage_interior.webp": {
+    "caption": [
+      "A quiet moment inside",
+      "Ein ruhiger Moment in der Hütte"
+    ],
+    "alt": [
+      "Pete beside the fireplace in the keeper’s cottage.",
+      "Pete am Kamin in der Hütte des Friedhofswärters."
+    ]
+  },
+  "gallery/05_ordinary_memorial.webp": {
+    "caption": [
+      "Every stone has a story",
+      "Jeder Stein erzählt eine Geschichte"
+    ],
+    "alt": [
+      "A weathered ordinary memorial in the graveyard, without revealing a quest inscription.",
+      "Ein verwitterter Grabstein auf dem Friedhof, ohne eine besondere Inschrift zu verraten."
+    ]
+  },
+  "gallery/06_sketchbook_character.webp": {
+    "caption": [
+      "Your personal sketchbook",
+      "Dein persönliches Skizzenbuch"
+    ],
+    "alt": [
+      "Pete’s illustrated personal sketchbook and condition page.",
+      "Petes illustriertes persönliches Skizzenbuch mit seiner Zustandsübersicht."
+    ]
+  },
+  "gallery/07_foraging.webp": {
+    "caption": [
+      "Small discoveries",
+      "Kleine Entdeckungen"
+    ],
+    "alt": [
+      "Wildflowers collected on the graveyard path.",
+      "Auf dem Friedhofsweg gesammelte Wildblumen."
+    ]
+  },
+  "gallery/08_underground_corridor.webp": {
+    "caption": [
+      "Beneath the old stones",
+      "Unter den alten Steinen"
+    ],
+    "alt": [
+      "A lantern-lit early underground corridor, without revealing a puzzle solution.",
+      "Ein von Laternen beleuchteter unterirdischer Gang, ohne eine Rätsellösung zu verraten."
+    ]
+  },
+  "gallery/09_sketchbook_backpack.webp": {
+    "caption": [
+      "Keep track of discoveries",
+      "Behalte deine Entdeckungen im Blick"
+    ],
+    "alt": [
+      "The backpack and equipment pages of Pete’s sketchbook.",
+      "Petes Rucksack und Ausrüstung im Skizzenbuch."
+    ]
+  },
+  "gallery/10_silas_digging.webp": {
+    "caption": [
+      "Silas at work",
+      "Silas bei der Arbeit"
+    ],
+    "alt": [
+      "Silas digs while Pete watches from the bank.",
+      "Silas gräbt, während Pete am Rand des Grabs zusieht."
+    ]
+  },
+  "gallery/11_pete_backflip.webp": {
+    "caption": [
+      "A little movement",
+      "Ein wenig Bewegung"
+    ],
+    "alt": [
+      "Pete performs a backflip on the open path.",
+      "Pete macht einen Rückwärtssalto auf dem freien Weg."
+    ]
   }
 }
