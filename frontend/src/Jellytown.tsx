@@ -128,7 +128,7 @@ export function Jellytown({de}:Props){
        <h1>{title}</h1>
        <p className="hero-tagline">{t('Some secrets are buried deeper than others.','Manche Geheimnisse liegen tiefer als andere.')}</p>
        {para('Explore Marmalwick Cemetery, meet Silas Briar and uncover its mysteries. A standalone demo, not the opening chapter of the full game.','Erkunde den Friedhof von Marmalwick, triff Silas Briar und entdecke seine Geheimnisse. Eine eigenständige Demo, nicht das erste Kapitel des Hauptspiels.')}
-       <div className="row">{available?<a className="gold" href={available.href}>{t('Download for Windows','Windows-Download')}</a>:<a className="gold" href="#demo-teaser">{t('Watch the teaser','Teaser ansehen')} →</a>}<a className="gold" href="#browser-demo">{t("Browser edition – Coming soon","Browser-Version – Demnächst")} →</a></div>
+       <div className="row">{available?<a className="gold" href={available.href}>{t('Download for Windows','Windows-Download')}</a>:<a className="gold" href="#demo-teaser">{t('Watch the teaser','Teaser ansehen')} →</a>}</div>
      </>}
    </div>
    <span className="hero-credit">{page==='home'?t('Artwork from the illustrated introduction','Illustration aus dem Intro'):t('Graveyard Demo · Promotional image','Friedhofs-Demo · Werbebild')}</span>
@@ -166,9 +166,9 @@ export function Jellytown({de}:Props){
  {page==='graveyard'&&<>
  <div className="release"><small>Windows · {status} · {t("Free demo","Kostenlose Demo")}</small>
  {available?<div className="row"><a className="gold" href={available.href}>{t('Download for Windows','Windows-Download')} · {available.version} · {available.size}</a></div>:para('The Windows demo is in testing. We’ll post the download, release version and file size here once it’s approved.','Die Windows-Demo wird getestet. Nach der Freigabe findest du hier den Download, die Versionsnummer und die Dateigröße.')}
- <p>{t("Recommended experience · Original full-quality graphics · English and German","Empfohlenes Spielerlebnis · Ursprüngliche Grafikqualität · Deutsch und Englisch")}</p>
+ <p>{t("Windows desktop edition · English and German","Windows-Desktop-Version · Deutsch und Englisch")}</p>
  <a href="https://loofablegames.itch.io/">{t('Follow Loofable Games on itch.io','Folge Loofable Games auf itch.io')} ↗</a></div>
- <section id="browser-demo"><h2>{t("Browser Edition – Coming soon","Browser-Version – Demnächst verfügbar")}</h2><p>{t("The browser edition is currently undergoing performance optimization. For the recommended experience, download the Windows edition, which retains the original full-quality visuals, lighting and atmospheric effects.","Die Browser-Version wird derzeit für eine bessere Leistung optimiert. Für das beste Spielerlebnis empfehlen wir die Windows-Version mit der ursprünglichen Grafikqualität, Beleuchtung und atmosphärischen Effekten.")}</p></section><h2 id="demo-teaser">{t('Official teaser','Offizieller Teaser')}</h2>
+ <h2 id="demo-teaser">{t('Official teaser','Offizieller Teaser')}</h2>
  {film(demo.film,demo.poster,t('Official Graveyard Demo launch trailer','Offizieller Trailer zur Friedhofs-Demo'))}
  <h2>{t('Explore the graveyard','Erkunde den Friedhof')}</h2>
  {para('Gather wildflowers and mushrooms beside the path. Read the weathered inscriptions, check your map and visit the keeper’s cottage. Between conversations, use your sketchbook to connect clues and keep track of the things you’ve found.','Sammle Wildblumen und Pilze am Wegesrand. Lies verwitterte Inschriften, schau auf die Karte und besuche das Haus des Wärters. Halte zwischen den Gesprächen Hinweise und Fundstücke im Skizzenbuch fest.')}
